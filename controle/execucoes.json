@@ -1700,7 +1700,7 @@
    "data": "2026-11-29",
    "tipo": "tarefa diária",
    "inicio": "2026-11-29T09:56:12Z",
-   "fim": null,
+   "fim": "2026-11-29T09:58:49Z",
    "ufs_pesquisadas": [
     "ES",
     "AL",
@@ -1738,10 +1738,10 @@
     "WebFetch: limitação da ferramenta (indisponível); leitura com curl",
     "mcp__claude-artifacts: ferramentas novas do painel indisponíveis; usadas ArtifactData/Artifact (fallback P11)"
    ],
-   "painel_atualizado": false,
-   "painel_arquivo": null,
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/3d5261bc07f691d146bfba0c95b34a13",
    "github_atualizado": true,
-   "github_commit": null,
+   "github_commit": "b5a955e5e6e2b1a733667bc77065b1f20f677315",
    "falhas": [],
    "nota": "PCI sem concursos novos hoje. Novos por fonte secundária (busca): DPDF (Analista de Apoio à Assistência Judiciária – Contabilidade, Instituto ACCESS, inscrições 03/12/2026–07/01/2027, prova 21/02/2027) e CREF22/ES (Contador I, IBADE, inscrições encerradas em 20/10, prova 13/12/2026). Páginas oficiais da ACCESS e do CREF22 bloqueadas pela rede. Buscas de retificação (Faina, Agronômica, Cândido Rodrigues, UFMS) sem prorrogações."
   }
