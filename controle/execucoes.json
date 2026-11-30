@@ -30,7 +30,7 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 0,
+ "proxima_posicao": 6,
  "execucoes": [
   {
    "data": "2026-10-25",
@@ -1744,6 +1744,50 @@
    "github_commit": "b5a955e5e6e2b1a733667bc77065b1f20f677315",
    "falhas": [],
    "nota": "PCI sem concursos novos hoje. Novos por fonte secundária (busca): DPDF (Analista de Apoio à Assistência Judiciária – Contabilidade, Instituto ACCESS, inscrições 03/12/2026–07/01/2027, prova 21/02/2027) e CREF22/ES (Contador I, IBADE, inscrições encerradas em 20/10, prova 13/12/2026). Páginas oficiais da ACCESS e do CREF22 bloqueadas pela rede. Buscas de retificação (Faina, Agronômica, Cândido Rodrigues, UFMS) sem prorrogações."
+  },
+  {
+   "data": "2026-11-30",
+   "tipo": "tarefa diária",
+   "inicio": "2026-11-30T09:56:22Z",
+   "fim": null,
+   "ufs_pesquisadas": [
+    "SP",
+    "BA",
+    "PA",
+    "SC",
+    "PI",
+    "AP"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "fundatec.org.br",
+    "institutoconsulplan.org.br",
+    "quadrix.org.br",
+    "idecan.org.br"
+   ],
+   "buscas": 32,
+   "concursos_examinados": 55,
+   "editais_lidos": 0,
+   "registros_antes": 194,
+   "registros_depois": 178,
+   "novos": 0,
+   "alterados": 8,
+   "removidos": 16,
+   "confirmados_oficialmente_hoje": 0,
+   "pendentes_de_verificacao": 158,
+   "fontes_inacessiveis": [
+    "vunesp.com.br: bloqueio do site (HTTP 403)",
+    "WebFetch: limitação da ferramenta (indisponível); leitura com curl",
+    "mcp__claude-artifacts: ferramentas novas do painel indisponíveis; usadas ArtifactData/Artifact (fallback P11)"
+   ],
+   "painel_atualizado": false,
+   "painel_arquivo": null,
+   "github_atualizado": true,
+   "github_commit": null,
+   "falhas": [],
+   "nota": "Sem concursos novos (PCI e buscas). Removidos 16 com prova em 29/11/2026 (entre eles Alvorada/RS e CRBio-01, ambos confirmados em edital oficial, e TCE-MA). Câmara de Nova Ponte/MG mantida: data da prova 27/12/2026 encontrada em busca (fonte secundária). Encerrados: Câmara de Portel/PA e Prefeitura de Ibirama/SC. Abertos automaticamente: Câmara de Lajinha/MG, Vargem Grande do Sul/SP, Adolfo/SP, Itupeva/SP e CRO-PR. Buscas de prorrogação (Cuiabá, Aracruz, Novo Xingu, Santa Terezinha do Progresso, Ribeirãozinho, Três Pontas, Luzerna, Realeza) sem novidades."
   }
  ]
 }
