@@ -30,7 +30,7 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 6,
+ "proxima_posicao": 12,
  "execucoes": [
   {
    "data": "2026-10-25",
@@ -1788,6 +1788,53 @@
    "github_commit": "d3efd893d71769b8d0d3eacd01c764f803b0c368",
    "falhas": [],
    "nota": "Sem concursos novos (PCI e buscas). Removidos 16 com prova em 29/11/2026 (entre eles Alvorada/RS e CRBio-01, ambos confirmados em edital oficial, e TCE-MA). Câmara de Nova Ponte/MG mantida: data da prova 27/12/2026 encontrada em busca (fonte secundária). Encerrados: Câmara de Portel/PA e Prefeitura de Ibirama/SC. Abertos automaticamente: Câmara de Lajinha/MG, Vargem Grande do Sul/SP, Adolfo/SP, Itupeva/SP e CRO-PR. Buscas de prorrogação (Cuiabá, Aracruz, Novo Xingu, Santa Terezinha do Progresso, Ribeirãozinho, Três Pontas, Luzerna, Realeza) sem novidades."
+  },
+  {
+   "data": "2026-12-01",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-01T09:55:45Z",
+   "fim": null,
+   "ufs_pesquisadas": [
+    "MG",
+    "PE",
+    "AM",
+    "GO",
+    "RN",
+    "RR"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "institutoconsulplan.org.br",
+    "quadrix.org.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "idecan.org.br"
+   ],
+   "buscas": 33,
+   "concursos_examinados": 55,
+   "editais_lidos": 1,
+   "registros_antes": 178,
+   "registros_depois": 179,
+   "novos": 1,
+   "alterados": 11,
+   "removidos": 0,
+   "confirmados_oficialmente_hoje": 0,
+   "pendentes_de_verificacao": 159,
+   "fontes_inacessiveis": [
+    "vunesp.com.br: bloqueio do site (HTTP 403)",
+    "WebFetch: limitação da ferramenta (indisponível); leitura com curl",
+    "mcp__claude-artifacts: ferramentas novas do painel indisponíveis; usadas ArtifactData/Artifact (fallback P11)"
+   ],
+   "painel_atualizado": false,
+   "painel_arquivo": null,
+   "github_atualizado": true,
+   "github_commit": null,
+   "falhas": [],
+   "nota": "Novo por fonte secundária (PCI, 30/11): Câmara de Sertãozinho/SP (Contador CR, Vunesp, 14/12/2026–04/02/2027, prova 21/03/2027). Alterados por fonte secundária: Câmara de Quatro Barras/PR (inscrições reabertas de 30/11 a 21/12) e Prefeitura de Ibirama/SC (prova 13/12/2026). Página oficial lida: MANAUSPREV na FCC (já constava; convocação para provas publicada em 25/11). Encerrados: Novo Xingu, Uirapuru, Câmaras de Cuiabá, Santa Terezinha do Progresso (suspenso), São João do Piauí e Aracruz, Guabiju. Abertos automaticamente: Câmara de Serranos e UNITAU."
   }
  ]
 }
