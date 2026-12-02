@@ -30,7 +30,7 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 12,
+ "proxima_posicao": 18,
  "execucoes": [
   {
    "data": "2026-10-25",
@@ -1835,6 +1835,55 @@
    "github_commit": "e583d44b64a95fc7f8451c35fcfbf9667e9a1b6f",
    "falhas": [],
    "nota": "Novo por fonte secundária (PCI, 30/11): Câmara de Sertãozinho/SP (Contador CR, Vunesp, 14/12/2026–04/02/2027, prova 21/03/2027). Alterados por fonte secundária: Câmara de Quatro Barras/PR (inscrições reabertas de 30/11 a 21/12) e Prefeitura de Ibirama/SC (prova 13/12/2026). Página oficial lida: MANAUSPREV na FCC (já constava; convocação para provas publicada em 25/11). Encerrados: Novo Xingu, Uirapuru, Câmaras de Cuiabá, Santa Terezinha do Progresso (suspenso), São João do Piauí e Aracruz, Guabiju. Abertos automaticamente: Câmara de Serranos e UNITAU."
+  },
+  {
+   "data": "2026-12-02",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-02T09:57:02Z",
+   "fim": null,
+   "ufs_pesquisadas": [
+    "RJ",
+    "CE",
+    "MT",
+    "RS",
+    "PB",
+    "AC"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "fundatec.org.br",
+    "institutoconsulplan.org.br",
+    "quadrix.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "idecan.org.br"
+   ],
+   "buscas": 30,
+   "concursos_examinados": 55,
+   "editais_lidos": 0,
+   "registros_antes": 179,
+   "registros_depois": 183,
+   "novos": 4,
+   "alterados": 3,
+   "removidos": 0,
+   "confirmados_oficialmente_hoje": 0,
+   "pendentes_de_verificacao": 163,
+   "fontes_inacessiveis": [
+    "vunesp.com.br: bloqueio do site (HTTP 403)",
+    "concursos.furb.br: bloqueio de rede (proxy CONNECT 403)",
+    "fafipa.org: sem conexão (bloqueio de rede)",
+    "WebFetch: limitação da ferramenta (indisponível); leitura com curl",
+    "mcp__claude-artifacts: ferramentas novas do painel indisponíveis; usadas ArtifactData/Artifact (fallback P11)"
+   ],
+   "painel_atualizado": false,
+   "painel_arquivo": null,
+   "github_atualizado": true,
+   "github_commit": null,
+   "falhas": [],
+   "nota": "Novos por fonte secundária (PCI, 01/12): Câmara de Paranaguá/PR (Contador, Analista Contábil e Técnico em Contabilidade, FAFIPA, 06/12–06/01/2027, prova 31/01/2027), Câmara de Itamonte/MG (Contador e Controlador Interno, 03/02–04/03/2027, prova 28/03/2027), Prefeitura de Major Gercino/SC (Contador e Controlador Interno, FURB, 08/12–07/01/2027, prova 31/01/2027) e Prefeitura de Vera Cruz/SP (Contador e Controle Interno, IBEPP, até 03/01/2027, prova 31/01/2027). Encerrados: Câmara de Unaí e Ribeirãozinho do Maranhão. Aberto automaticamente: Novo São Joaquim/MT. Sem prorrogações encontradas (Três Pontas, Contagem, Faina, Agronômica, Cândido Rodrigues)."
   }
  ]
 }
