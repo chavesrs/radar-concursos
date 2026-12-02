@@ -1840,7 +1840,7 @@
    "data": "2026-12-02",
    "tipo": "tarefa diária",
    "inicio": "2026-12-02T09:57:02Z",
-   "fim": null,
+   "fim": "2026-12-02T09:59:46Z",
    "ufs_pesquisadas": [
     "RJ",
     "CE",
@@ -1878,10 +1878,10 @@
     "WebFetch: limitação da ferramenta (indisponível); leitura com curl",
     "mcp__claude-artifacts: ferramentas novas do painel indisponíveis; usadas ArtifactData/Artifact (fallback P11)"
    ],
-   "painel_atualizado": false,
-   "painel_arquivo": null,
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/70e44e0751ee2ceede80a54f50dd7a43",
    "github_atualizado": true,
-   "github_commit": null,
+   "github_commit": "78c12031c5f3e60497cb7a2af19c7918ec6afd4a",
    "falhas": [],
    "nota": "Novos por fonte secundária (PCI, 01/12): Câmara de Paranaguá/PR (Contador, Analista Contábil e Técnico em Contabilidade, FAFIPA, 06/12–06/01/2027, prova 31/01/2027), Câmara de Itamonte/MG (Contador e Controlador Interno, 03/02–04/03/2027, prova 28/03/2027), Prefeitura de Major Gercino/SC (Contador e Controlador Interno, FURB, 08/12–07/01/2027, prova 31/01/2027) e Prefeitura de Vera Cruz/SP (Contador e Controle Interno, IBEPP, até 03/01/2027, prova 31/01/2027). Encerrados: Câmara de Unaí e Ribeirãozinho do Maranhão. Aberto automaticamente: Novo São Joaquim/MT. Sem prorrogações encontradas (Três Pontas, Contagem, Faina, Agronômica, Cândido Rodrigues)."
   }
