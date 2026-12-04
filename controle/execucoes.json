@@ -1932,7 +1932,7 @@
    "data": "2026-12-04",
    "tipo": "tarefa diária",
    "inicio": "2026-12-04T09:55:57Z",
-   "fim": null,
+   "fim": "2026-12-04T09:59:40Z",
    "ufs_pesquisadas": [
     "DF",
     "SE",
@@ -1966,10 +1966,10 @@
     "WebFetch: limitação da ferramenta (indisponível); leitura com curl",
     "mcp__claude-artifacts: ferramentas novas do painel indisponíveis; usadas ArtifactData/Artifact (fallback P11)"
    ],
-   "painel_atualizado": false,
-   "painel_arquivo": null,
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/ad2dd7558eefc8da3995ff183244c3f9",
    "github_atualizado": true,
-   "github_commit": null,
+   "github_commit": "fcca9e183ba3fdc927a401b5b9b595cf04d9a95f",
    "falhas": [],
    "nota": "Novos por fonte secundária (PCI, 03/12): Câmara de Simões Filho/BA (Auditor de Controle Interno, Consulplan, 09/12–14/01/2027, prova 28/02/2027), Prefeitura de Santa Teresa/ES (Contador, Auditor Público Interno e Controlador Geral Interno, Access, 09/12–14/01/2027, prova 14/02/2027), Prefeitura de São Jorge do Ivaí/PR (Contador CR, FAFIPA, 09/12–10/01/2027, prova 14/02/2027), Prefeitura de Itapema/SC (Contador, FURB, 15/12–21/01/2027, prova 21/02/2027) e Prefeitura de Passa-Quatro/MG (Controlador Interno, AB Concursos, 04/02–08/03/2027, prova 11/04/2027). Alterados: Câmara de Serranos/MG (prova 17/01/2027 e banca Instituto Dom, PCI), Câmara de Caratinga/MG (banca Consulplan, PCI), SEAD-MA (página oficial da FCC relida: datas confirmadas, verificado_em atualizado), e situação automática de Contagem/MG, Realeza/PR, Faina/GO, Luzerna/SC (encerradas) e Rio Branco/MT (abertas). Página oficial lida: concursosfcc.com.br/concursos/seadm226/index.html."
   }
