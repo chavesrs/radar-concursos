@@ -30,7 +30,7 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 24,
+ "proxima_posicao": 3,
  "execucoes": [
   {
    "data": "2026-10-25",
@@ -1927,6 +1927,51 @@
    "github_commit": "96438031efd175938e2641bcc3c0875be41b85f7",
    "falhas": [],
    "nota": "Novos por fonte secundária (PCI, 02/12): Câmara de Pedra do Indaiá/MG (Contador Legislativo, 1 vaga, inscrições 22/02–23/03/2027, prova 18/04/2027), Prefeitura de Tapes/RS (Contador, Instituto Legalle, 02/12–31/12/2026, prova 31/01/2027) e Prefeitura de Duartina/SP (Controlador Interno, 1 vaga, 03/12/2026–08/01/2027, prova 31/01/2027). Alterações automáticas de situação: Patis/MG e DPDF passaram a Inscrições abertas; Câmara de Três Pontas/MG passou a Inscrições encerradas. Sem prorrogações encontradas para UFMS, São Francisco do Sul, Tupaciguara e Três Pontas. Nenhum edital lido hoje."
+  },
+  {
+   "data": "2026-12-04",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-04T09:55:57Z",
+   "fim": null,
+   "ufs_pesquisadas": [
+    "DF",
+    "SE",
+    "TO",
+    "SP",
+    "BA",
+    "PA"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "fundatec.org.br",
+    "institutoconsulplan.org.br",
+    "institutoaocp.org.br",
+    "ibfc.org.br",
+    "idecan.org.br"
+   ],
+   "buscas": 30,
+   "concursos_examinados": 60,
+   "editais_lidos": 1,
+   "registros_antes": 186,
+   "registros_depois": 191,
+   "novos": 5,
+   "alterados": 8,
+   "removidos": 0,
+   "confirmados_oficialmente_hoje": 0,
+   "pendentes_de_verificacao": 171,
+   "fontes_inacessiveis": [
+    "vunesp.com.br: bloqueio do site (HTTP 403)",
+    "WebFetch: limitação da ferramenta (indisponível); leitura com curl",
+    "mcp__claude-artifacts: ferramentas novas do painel indisponíveis; usadas ArtifactData/Artifact (fallback P11)"
+   ],
+   "painel_atualizado": false,
+   "painel_arquivo": null,
+   "github_atualizado": true,
+   "github_commit": null,
+   "falhas": [],
+   "nota": "Novos por fonte secundária (PCI, 03/12): Câmara de Simões Filho/BA (Auditor de Controle Interno, Consulplan, 09/12–14/01/2027, prova 28/02/2027), Prefeitura de Santa Teresa/ES (Contador, Auditor Público Interno e Controlador Geral Interno, Access, 09/12–14/01/2027, prova 14/02/2027), Prefeitura de São Jorge do Ivaí/PR (Contador CR, FAFIPA, 09/12–10/01/2027, prova 14/02/2027), Prefeitura de Itapema/SC (Contador, FURB, 15/12–21/01/2027, prova 21/02/2027) e Prefeitura de Passa-Quatro/MG (Controlador Interno, AB Concursos, 04/02–08/03/2027, prova 11/04/2027). Alterados: Câmara de Serranos/MG (prova 17/01/2027 e banca Instituto Dom, PCI), Câmara de Caratinga/MG (banca Consulplan, PCI), SEAD-MA (página oficial da FCC relida: datas confirmadas, verificado_em atualizado), e situação automática de Contagem/MG, Realeza/PR, Faina/GO, Luzerna/SC (encerradas) e Rio Branco/MT (abertas). Página oficial lida: concursosfcc.com.br/concursos/seadm226/index.html."
   }
  ]
 }
