@@ -1977,7 +1977,7 @@
    "data": "2026-12-05",
    "tipo": "tarefa diária",
    "inicio": "2026-12-05T09:55:50Z",
-   "fim": null,
+   "fim": "2026-12-05T09:59:02Z",
    "ufs_pesquisadas": [
     "SC",
     "PI",
@@ -2014,10 +2014,10 @@
     "WebFetch: limitação da ferramenta (indisponível); leitura com curl",
     "mcp__claude-artifacts: ferramentas novas do painel indisponíveis; usadas ArtifactData/Artifact (fallback P11)"
    ],
-   "painel_atualizado": false,
-   "painel_arquivo": null,
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/21811c9f07b905664cc4f5e63a60b8af",
    "github_atualizado": true,
-   "github_commit": null,
+   "github_commit": "e2aaba4fcf361712b9671c14be7e2afea151a352",
    "falhas": [],
    "nota": "Novos por fonte secundária: Prefeitura de Guiratinga/MT (Auditor Público Interno e Técnico em Contabilidade, Selecon, 10/12–20/01/2027, prova 14/02/2027), Prefeitura de Imbuia/SC (Contador CR, SC Treinamentos, 04/12–04/01/2027, prova 17/01/2027), Prefeitura de Pirangi/SP (Contador CR e Controlador Interno, GL Consultoria, 07/12–04/01/2027, prova 17/01/2027), CONFEF (Analista Contábil, Quadrix, 02/12–11/01/2027, prova 07/03/2027) e CGE-AP (Auditor de Controle Interno, previsto). Alterados: Prefeitura de Muqui/ES (concurso retomado; inscrições 07/12–21/12/2026, A Gazeta, fonte secundária) e situação automática de UFMS, Agronômica/SC e Cândido Rodrigues/SP (encerradas). Edital oficial lido: Câmara de Ponta Porã/MS no CDN do Cebraspe (Contador e Controlador Interno), não incluído porque a prova foi em 01/11/2026."
   }
