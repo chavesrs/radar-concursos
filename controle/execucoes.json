@@ -30,7 +30,7 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 9,
+ "proxima_posicao": 15,
  "execucoes": [
   {
    "data": "2026-10-25",
@@ -2020,6 +2020,85 @@
    "github_commit": "e2aaba4fcf361712b9671c14be7e2afea151a352",
    "falhas": [],
    "nota": "Novos por fonte secundária: Prefeitura de Guiratinga/MT (Auditor Público Interno e Técnico em Contabilidade, Selecon, 10/12–20/01/2027, prova 14/02/2027), Prefeitura de Imbuia/SC (Contador CR, SC Treinamentos, 04/12–04/01/2027, prova 17/01/2027), Prefeitura de Pirangi/SP (Contador CR e Controlador Interno, GL Consultoria, 07/12–04/01/2027, prova 17/01/2027), CONFEF (Analista Contábil, Quadrix, 02/12–11/01/2027, prova 07/03/2027) e CGE-AP (Auditor de Controle Interno, previsto). Alterados: Prefeitura de Muqui/ES (concurso retomado; inscrições 07/12–21/12/2026, A Gazeta, fonte secundária) e situação automática de UFMS, Agronômica/SC e Cândido Rodrigues/SP (encerradas). Edital oficial lido: Câmara de Ponta Porã/MS no CDN do Cebraspe (Contador e Controlador Interno), não incluído porque a prova foi em 01/11/2026."
+  },
+  {
+   "data": "2026-12-06",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-06T09:55:58Z",
+   "fim": null,
+   "ufs_pesquisadas": [
+    "SC",
+    "PI",
+    "AP",
+    "MG",
+    "PE",
+    "AM"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "quadrix.org.br",
+    "institutoaocp.org.br",
+    "fundatec.org.br",
+    "institutoconsulplan.org.br",
+    "ibfc.org.br",
+    "idecan.org.br"
+   ],
+   "buscas": 30,
+   "concursos_examinados": 48,
+   "editais_lidos": [
+    "https://www.concursosfcc.com.br/concursos/cetes126/edital_01_2026_10_27__abertura_de_inscricao_ensino_superior_final.pdf",
+    "https://www.concursosfcc.com.br/concursos/cetes126/edital_03_retificacao_ensino_superior_23_11_26.pdf"
+   ],
+   "registros_antes": 196,
+   "registros_depois": 198,
+   "novos": [
+    "cetesb-analista-administrativo-contabilidade-2026",
+    "cge-rn-analista-controle-interno-previsto"
+   ],
+   "alterados": [
+    "confef-analista-contabil-2026",
+    "camara-paranagua-pr-2026"
+   ],
+   "removidos": [],
+   "confirmados_oficialmente_hoje": [
+    "cetesb-analista-administrativo-contabilidade-2026"
+   ],
+   "pendentes_de_verificacao": 177,
+   "fontes_inacessiveis": [
+    "vunesp.com.br (HTTP 403)",
+    "quadrix.org.br (HTTP 403, não retentado)",
+    "WebFetch indisponível (leitura via curl)",
+    "mcp__claude-artifacts indisponível (painel via Artifact/ArtifactData)"
+   ],
+   "painel_atualizado": false,
+   "painel_arquivo": null,
+   "github_atualizado": true,
+   "github_commit": null,
+   "falhas": [],
+   "nota": "Rodízio GO, RN, RR, RJ, CE, MT. CETESB incluída com edital oficial FCC lido (Contabilidade: 2 vagas, R$ 8.971,98, prova 21/02/2027). CGE-RN incluída como prevista. CONFEF: 3 vagas + 67 CR e R$ 9.350,00 (fontes secundárias). BANESTES (banco estadual, datas divergentes) não incluído.",
+   "ufs": [
+    "GO",
+    "RN",
+    "RR",
+    "RJ",
+    "CE",
+    "MT"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Quadrix",
+    "Consulplan",
+    "IBGP",
+    "FACET",
+    "Instituto Seleção",
+    "Comperve"
+   ]
   }
  ]
 }
