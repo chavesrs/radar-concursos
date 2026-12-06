@@ -2025,7 +2025,7 @@
    "data": "2026-12-06",
    "tipo": "tarefa diária",
    "inicio": "2026-12-06T09:55:58Z",
-   "fim": null,
+   "fim": "2026-12-06T09:59:58Z",
    "ufs_pesquisadas": [
     "SC",
     "PI",
@@ -2073,10 +2073,10 @@
     "WebFetch indisponível (leitura via curl)",
     "mcp__claude-artifacts indisponível (painel via Artifact/ArtifactData)"
    ],
-   "painel_atualizado": false,
-   "painel_arquivo": null,
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/f48b2811660f7e77226cfa9fd9c80c3d",
    "github_atualizado": true,
-   "github_commit": null,
+   "github_commit": "b66b747b6fa7bed3ce34fac341304387b0708412",
    "falhas": [],
    "nota": "Rodízio GO, RN, RR, RJ, CE, MT. CETESB incluída com edital oficial FCC lido (Contabilidade: 2 vagas, R$ 8.971,98, prova 21/02/2027). CGE-RN incluída como prevista. CONFEF: 3 vagas + 67 CR e R$ 9.350,00 (fontes secundárias). BANESTES (banco estadual, datas divergentes) não incluído.",
    "ufs": [
