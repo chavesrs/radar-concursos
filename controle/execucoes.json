@@ -2104,7 +2104,7 @@
    "data": "2026-12-07",
    "tipo": "tarefa diária",
    "inicio": "2026-12-07T09:55:31Z",
-   "fim": null,
+   "fim": "2026-12-07T09:58:32Z",
    "ufs_pesquisadas": [
     "RS",
     "PB",
@@ -2175,10 +2175,10 @@
     "WebFetch: indisponível (ferramenta; leitura via curl)",
     "mcp__claude-artifacts: indisponível (ferramenta; painel via Artifact/ArtifactData)"
    ],
-   "painel_atualizado": false,
-   "painel_arquivo": null,
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/094e2ea5da29016bbf26ae6b18d7ac51",
    "github_atualizado": true,
-   "github_commit": null,
+   "github_commit": "ad4d77b5d7fb08c35469e076f1a109bb091d5fa7",
    "falhas": [],
    "nota": "Rodízio RS, PB, AC, PR, MA, MS. 24 registros removidos (provas em 06/12/2026). Novo: Câmara de Arvoredo/SC (Contabilista, fonte secundária). Salários de Patrocínio Paulista e Lutécia preenchidos por fontes secundárias. Nenhum edital oficial lido hoje.",
    "ufs": [
