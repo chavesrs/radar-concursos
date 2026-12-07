@@ -30,7 +30,7 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 15,
+ "proxima_posicao": 21,
  "execucoes": [
   {
    "data": "2026-10-25",
@@ -2098,6 +2098,106 @@
     "FACET",
     "Instituto Seleção",
     "Comperve"
+   ]
+  },
+  {
+   "data": "2026-12-07",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-07T09:55:31Z",
+   "fim": null,
+   "ufs_pesquisadas": [
+    "RS",
+    "PB",
+    "AC",
+    "PR",
+    "MA",
+    "MS"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "institutoconsulplan.org.br",
+    "idecan.org.br"
+   ],
+   "buscas": 30,
+   "concursos_examinados": 55,
+   "editais_lidos": [],
+   "registros_antes": 198,
+   "registros_depois": 175,
+   "novos": [
+    "camara-arvoredo-sc-2026"
+   ],
+   "alterados": [
+    "prefeitura-patrocinio-paulista-sp-2026",
+    "prefeitura-lutecia-sp-2026-02",
+    "camara-caratinga-mg-2026",
+    "prefeitura-muqui-es-2026",
+    "prefeitura-chapeco-sc-2026",
+    "prefeitura-pirangi-sp-2026",
+    "prefeitura-altair-sp-2026"
+   ],
+   "removidos": [
+    "camara-altair-sp-2026",
+    "camara-erval-velho-sc-2026",
+    "camara-goianinha-rn-2026",
+    "camara-mossoro-rn-2026",
+    "camara-municipal-de-bage-rs-rs-2026",
+    "camara-municipal-de-cerro-cora-rn-rn-2026",
+    "camara-municipal-de-ibiuna-sp-sp-2026",
+    "camara-municipal-de-santana-do-serido-rn-rn-2026",
+    "camara-municipal-de-sao-joao-do-sabugi-rn-rn-2026",
+    "camara-municipal-de-tibau-do-sul-rn-rn-2026",
+    "camara-sao-geraldo-do-araguaia-pa-2026",
+    "curitiba-superior-2026",
+    "francisco-macedo-pi-2026",
+    "manausprev-analista-2026",
+    "prefeitura-de-acari-rn-rn-2026",
+    "prefeitura-de-bela-vista-do-piaui-pi-pi-2026",
+    "prefeitura-de-cha-preta-al-al-2026",
+    "prefeitura-de-ilhota-sc-sc-2026",
+    "prefeitura-de-itarema-ce-ce-2026",
+    "prefeitura-de-jucurutu-rn-rn-2026",
+    "prefeitura-de-nova-boa-vista-rs-rs-2026",
+    "prefeitura-de-rio-negrinho-e-orgaos-municipais-sc-sc-2026",
+    "prefeitura-ipero-sp-2026",
+    "prefeitura-murutinga-do-sul-sp-2026"
+   ],
+   "confirmados_oficialmente_hoje": [],
+   "pendentes_de_verificacao": 156,
+   "fontes_inacessiveis": [
+    "vunesp.com.br: HTTP 403 (site)",
+    "fundatec.org.br: página do concurso veio vazia via curl (site/ferramenta)",
+    "folha.qconcursos.com: Cloudflare, não acessado (site)",
+    "WebFetch: indisponível (ferramenta; leitura via curl)",
+    "mcp__claude-artifacts: indisponível (ferramenta; painel via Artifact/ArtifactData)"
+   ],
+   "painel_atualizado": false,
+   "painel_arquivo": null,
+   "github_atualizado": true,
+   "github_commit": null,
+   "falhas": [],
+   "nota": "Rodízio RS, PB, AC, PR, MA, MS. 24 registros removidos (provas em 06/12/2026). Novo: Câmara de Arvoredo/SC (Contabilista, fonte secundária). Salários de Patrocínio Paulista e Lutécia preenchidos por fontes secundárias. Nenhum edital oficial lido hoje.",
+   "ufs": [
+    "RS",
+    "PB",
+    "AC",
+    "PR",
+    "MA",
+    "MS"
+   ],
+   "bancas": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "institutoconsulplan.org.br",
+    "idecan.org.br"
    ]
   }
  ]
