@@ -30,7 +30,7 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 21,
+ "proxima_posicao": 0,
  "execucoes": [
   {
    "data": "2026-10-25",
@@ -2193,6 +2193,88 @@
     "cebraspe.org.br",
     "conhecimento.fgv.br",
     "concursosfcc.com.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "institutoconsulplan.org.br",
+    "idecan.org.br"
+   ]
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-08T09:55:22Z",
+   "fim": null,
+   "ufs_pesquisadas": [
+    "ES",
+    "AL",
+    "RO",
+    "DF",
+    "SE",
+    "TO"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "quadrix.org.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "institutoconsulplan.org.br",
+    "idecan.org.br"
+   ],
+   "buscas": 30,
+   "concursos_examinados": 60,
+   "editais_lidos": [],
+   "registros_antes": 175,
+   "registros_depois": 176,
+   "novos": [
+    "prefeitura-santa-terezinha-sc-2026"
+   ],
+   "alterados": [
+    "crc-pe-previsto-2026",
+    "prefeitura-anchieta-es-2026",
+    "prefeitura-major-gercino-sc-2026",
+    "camara-municipal-de-tupaciguara-mg-mg-2026",
+    "camara-sao-francisco-do-sul-sc-2026",
+    "ipam-porto-velho-ro-2026",
+    "camara-sete-barras-sp-2026",
+    "cis-itu-sp-2026",
+    "prefeitura-sao-mateus-do-maranhao-ma-2026"
+   ],
+   "removidos": [],
+   "confirmados_oficialmente_hoje": [],
+   "pendentes_de_verificacao": 157,
+   "fontes_inacessiveis": [
+    "vunesp.com.br: HTTP 403 (site)",
+    "fundatec.org.br: página do concurso devolveu HTTP 202 sem conteúdo (site)",
+    "quadrix.org.br: não acessado (HTTP 403 em execuções anteriores)",
+    "folha.qconcursos.com: Cloudflare, não acessado (site)",
+    "WebFetch: indisponível (ferramenta; leitura via curl)",
+    "mcp__claude-artifacts: indisponível (ferramenta; painel via Artifact/ArtifactData)"
+   ],
+   "painel_atualizado": false,
+   "painel_arquivo": null,
+   "github_atualizado": true,
+   "github_commit": null,
+   "falhas": [],
+   "nota": "Rodízio ES, AL, RO, DF, SE, TO. CRC-PE passou de previsto para inscrições abertas (edital 01/2026, fonte secundária). Novo: Prefeitura de Santa Terezinha/SC (Contador). Anchieta: prova 21/02/2027. Edital de Porto Firme/MG (Consulplan) lido: sem cargo contábil, não incluído. Nenhum registro confirmado oficialmente hoje.",
+   "ufs": [
+    "ES",
+    "AL",
+    "RO",
+    "DF",
+    "SE",
+    "TO"
+   ],
+   "bancas": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "quadrix.org.br",
     "fundatec.org.br",
     "ibfc.org.br",
     "institutoaocp.org.br",
