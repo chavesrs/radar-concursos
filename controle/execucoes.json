@@ -2204,7 +2204,7 @@
    "data": "2026-12-08",
    "tipo": "tarefa diária",
    "inicio": "2026-12-08T09:55:22Z",
-   "fim": null,
+   "fim": "2026-12-08T09:58:48Z",
    "ufs_pesquisadas": [
     "ES",
     "AL",
@@ -2227,7 +2227,9 @@
    ],
    "buscas": 30,
    "concursos_examinados": 60,
-   "editais_lidos": [],
+   "editais_lidos": [
+    "https://cdnsite.institutoconsulplan.org.br/concursos/1332/68518e7606954a6c9a5958191762edce.pdf (Porto Firme/MG, sem cargo contábil)"
+   ],
    "registros_antes": 175,
    "registros_depois": 176,
    "novos": [
@@ -2255,11 +2257,13 @@
     "WebFetch: indisponível (ferramenta; leitura via curl)",
     "mcp__claude-artifacts: indisponível (ferramenta; painel via Artifact/ArtifactData)"
    ],
-   "painel_atualizado": false,
-   "painel_arquivo": null,
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/ee24b884ac64333b9c901bc462f296da",
    "github_atualizado": true,
-   "github_commit": null,
-   "falhas": [],
+   "github_commit": "1a245bdc6e5ae3f60e518445452ad7f5717bb2d1",
+   "falhas": [
+    "Painel: primeira gravação de updated.at com horário estimado (09:58:40Z), corrigido para o horário real 09:58:32Z (versão 54)."
+   ],
    "nota": "Rodízio ES, AL, RO, DF, SE, TO. CRC-PE passou de previsto para inscrições abertas (edital 01/2026, fonte secundária). Novo: Prefeitura de Santa Terezinha/SC (Contador). Anchieta: prova 21/02/2027. Edital de Porto Firme/MG (Consulplan) lido: sem cargo contábil, não incluído. Nenhum registro confirmado oficialmente hoje.",
    "ufs": [
     "ES",
