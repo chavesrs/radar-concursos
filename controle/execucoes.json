@@ -30,7 +30,7 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 0,
+ "proxima_posicao": 6,
  "execucoes": [
   {
    "data": "2026-10-25",
@@ -2284,6 +2284,80 @@
     "institutoaocp.org.br",
     "institutoconsulplan.org.br",
     "idecan.org.br"
+   ]
+  },
+  {
+   "data": "2026-12-09",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-09T09:56:00Z",
+   "fim": null,
+   "ufs_pesquisadas": [
+    "SP",
+    "BA",
+    "PA",
+    "SC",
+    "PI",
+    "AP"
+   ],
+   "bancas_consultadas_no_site": [
+    "Cebraspe (200)",
+    "FGV (200)",
+    "FCC (200)"
+   ],
+   "buscas": 31,
+   "concursos_examinados": 40,
+   "editais_lidos": [],
+   "registros_antes": 176,
+   "registros_depois": 180,
+   "novos": [
+    "prefeitura-divinolandia-sp-2026",
+    "prefeitura-vera-cruz-rs-2026",
+    "prefeitura-vitoria-das-missoes-rs-2026",
+    "prefeitura-saudades-sc-2026"
+   ],
+   "alterados": [
+    "camara-simoes-filho-ba-2026",
+    "prefeitura-santa-teresa-es-2026",
+    "prefeitura-sao-jorge-do-ivai-pr-2026"
+   ],
+   "removidos": [],
+   "confirmados_oficialmente_hoje": [],
+   "pendentes_de_verificacao": [
+    "Divinolândia, Vera Cruz/RS, Vitória das Missões e Saudades: salário do cargo e edital oficial",
+    "Osasco/SP (Vunesp, edital 003/2026): conferir se há cargo contábil",
+    "Receita Federal (FGV): edital previsto para dezembro"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br (HTTP 403)",
+    "indepac.selecao.net.br, institutolegalle.org.br, concursos.objetivas.com.br, unioeste.br (bloqueados pela rede; não houve nova tentativa)"
+   ],
+   "painel_atualizado": false,
+   "painel_arquivo": null,
+   "github_atualizado": true,
+   "github_commit": null,
+   "falhas": [],
+   "nota": "Rodízio SP, BA, PA, SC, PI, AP. Novos por fonte secundária: Prefeitura de Divinolândia/SP (Contador, INDEPAC, 11/12–07/01, prova 31/01/2027), Prefeitura de Vera Cruz/RS (Auditor de Controle Interno e Técnico em Contabilidade, Instituto Legalle, 09/12–07/01, prova 14/02/2027), Prefeitura de Vitória das Missões/RS (Contador e Técnico em Contabilidade CR, Objetiva, 15/12–30/12, prova 28/02/2027) e Prefeitura de Saudades/SC (Auditor de Controle Interno CR, Unioeste, 15/12–12/01, prova 31/01/2027). Três registros passaram a inscrições abertas. Processos seletivos temporários (CIM-AMFRI, Pedras Grandes/SC, Lages/SC) não incluídos por não serem concursos públicos. Nenhum edital oficial lido hoje.",
+   "ufs": [
+    "SP",
+    "BA",
+    "PA",
+    "SC",
+    "PI",
+    "AP"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Consulplan",
+    "Instituto AOCP",
+    "IBFC",
+    "Instituto Objetiva",
+    "Fundatec",
+    "INDEPAC",
+    "Instituto Legalle",
+    "Unioeste"
    ]
   }
  ]
