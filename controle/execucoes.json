@@ -2290,7 +2290,7 @@
    "data": "2026-12-09",
    "tipo": "tarefa diária",
    "inicio": "2026-12-09T09:56:00Z",
-   "fim": null,
+   "fim": "2026-12-09T09:59:55Z",
    "ufs_pesquisadas": [
     "SP",
     "BA",
@@ -2331,10 +2331,10 @@
     "vunesp.com.br (HTTP 403)",
     "indepac.selecao.net.br, institutolegalle.org.br, concursos.objetivas.com.br, unioeste.br (bloqueados pela rede; não houve nova tentativa)"
    ],
-   "painel_atualizado": false,
-   "painel_arquivo": null,
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/8ea7c705147e90e8c5e0583d7609fcf6 (versão 55, updated.at 2026-12-09T09:59:43Z)",
    "github_atualizado": true,
-   "github_commit": null,
+   "github_commit": "c11b7c47a6299d3ca036d9a07d4d4e7040617a5e",
    "falhas": [],
    "nota": "Rodízio SP, BA, PA, SC, PI, AP. Novos por fonte secundária: Prefeitura de Divinolândia/SP (Contador, INDEPAC, 11/12–07/01, prova 31/01/2027), Prefeitura de Vera Cruz/RS (Auditor de Controle Interno e Técnico em Contabilidade, Instituto Legalle, 09/12–07/01, prova 14/02/2027), Prefeitura de Vitória das Missões/RS (Contador e Técnico em Contabilidade CR, Objetiva, 15/12–30/12, prova 28/02/2027) e Prefeitura de Saudades/SC (Auditor de Controle Interno CR, Unioeste, 15/12–12/01, prova 31/01/2027). Três registros passaram a inscrições abertas. Processos seletivos temporários (CIM-AMFRI, Pedras Grandes/SC, Lages/SC) não incluídos por não serem concursos públicos. Nenhum edital oficial lido hoje.",
    "ufs": [
