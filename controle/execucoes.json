@@ -2364,7 +2364,7 @@
    "data": "2026-12-10",
    "tipo": "tarefa diária",
    "inicio": "2026-12-10T09:56:00Z",
-   "fim": null,
+   "fim": "2026-12-10T09:58:59Z",
    "ufs_pesquisadas": [
     "MG",
     "PE",
@@ -2411,10 +2411,10 @@
    "fontes_inacessiveis": [
     "vunesp.com.br: site (HTTP 403)"
    ],
-   "painel_atualizado": false,
-   "painel_arquivo": null,
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/9c6896233ecebf644d46ec89630c960d (versão 56, updated.at 2026-12-10T09:58:48Z)",
    "github_atualizado": true,
-   "github_commit": null,
+   "github_commit": "0b42cfe5125ff9ec0c44038d896c3831f2c22c8b",
    "falhas": [],
    "nota": "Rodízio MG, PE, AM, GO, RN, RR. Novo com edital oficial lido: IF Sudeste MG (Edital 10/2026, Contador 1 vaga R$ 5.215,39 e Técnico em Contabilidade 1 vaga, Access, 21/12–04/02/2027, prova 21/03/2027, conteúdo confirmado). Novo por fonte secundária: Prefeitura de Santana da Boa Vista/RS (Contador e Analista de Controle Interno CR, Consesp, 10/12–10/01, prova 31/01/2027). Rio Branco/MT: novo cronograma (16/12–20/01, prova 14/02/2027). Três registros passaram a inscrições encerradas e Guiratinga a abertas.",
    "ufs": [
