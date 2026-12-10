@@ -30,7 +30,7 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 6,
+ "proxima_posicao": 12,
  "execucoes": [
   {
    "data": "2026-10-25",
@@ -2358,6 +2358,86 @@
     "INDEPAC",
     "Instituto Legalle",
     "Unioeste"
+   ]
+  },
+  {
+   "data": "2026-12-10",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-10T09:56:00Z",
+   "fim": null,
+   "ufs_pesquisadas": [
+    "MG",
+    "PE",
+    "AM",
+    "GO",
+    "RN",
+    "RR"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "institutoconsulplan.org.br",
+    "idecan.org.br",
+    "institutoaocp.org.br",
+    "ibfc.org.br",
+    "fundatec.org.br"
+   ],
+   "buscas": 30,
+   "concursos_examinados": 45,
+   "editais_lidos": [
+    "https://www.ifsudestemg.edu.br/editais/reitoria/concurso-servidor-efetivo/edital-no-10-2026-tecnico-administrativo-em-educacao/edital-de-aberturatae-if-sudeste-mg.pdf/@@download/file"
+   ],
+   "registros_antes": 180,
+   "registros_depois": 182,
+   "novos": [
+    "if-sudeste-mg-tae-2026",
+    "prefeitura-santana-da-boa-vista-rs-2026"
+   ],
+   "alterados": [
+    "prefeitura-camara-rio-branco-mt-2026 (novo cronograma, fonte secundária)",
+    "prefeitura-guiratinga-mt-2026 (inscrições abertas)",
+    "camara-soledade-rs-2026, prefeitura-patrocinio-paulista-sp-2026, camara-arvoredo-sc-2026 (inscrições encerradas)"
+   ],
+   "removidos": [],
+   "confirmados_oficialmente_hoje": [
+    "if-sudeste-mg-tae-2026"
+   ],
+   "pendentes_de_verificacao": [
+    "Santana da Boa Vista/RS: edital oficial e salário",
+    "Rio Branco/MT: retificação com novo cronograma não lida na fonte oficial",
+    "Divinolândia, Vera Cruz/RS, Vitória das Missões e Saudades: edital oficial"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)"
+   ],
+   "painel_atualizado": false,
+   "painel_arquivo": null,
+   "github_atualizado": true,
+   "github_commit": null,
+   "falhas": [],
+   "nota": "Rodízio MG, PE, AM, GO, RN, RR. Novo com edital oficial lido: IF Sudeste MG (Edital 10/2026, Contador 1 vaga R$ 5.215,39 e Técnico em Contabilidade 1 vaga, Access, 21/12–04/02/2027, prova 21/03/2027, conteúdo confirmado). Novo por fonte secundária: Prefeitura de Santana da Boa Vista/RS (Contador e Analista de Controle Interno CR, Consesp, 10/12–10/01, prova 31/01/2027). Rio Branco/MT: novo cronograma (16/12–20/01, prova 14/02/2027). Três registros passaram a inscrições encerradas e Guiratinga a abertas.",
+   "ufs": [
+    "MG",
+    "PE",
+    "AM",
+    "GO",
+    "RN",
+    "RR"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Consulplan",
+    "Idecan",
+    "Instituto AOCP",
+    "IBFC",
+    "Fundatec",
+    "IBGP",
+    "Instituto Access",
+    "Consesp",
+    "IDIB/Igeduc/Legatus"
    ]
   }
  ]
