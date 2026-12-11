@@ -30,7 +30,7 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 12,
+ "proxima_posicao": 18,
  "execucoes": [
   {
    "data": "2026-10-25",
@@ -2417,6 +2417,84 @@
    "github_commit": "0b42cfe5125ff9ec0c44038d896c3831f2c22c8b",
    "falhas": [],
    "nota": "Rodízio MG, PE, AM, GO, RN, RR. Novo com edital oficial lido: IF Sudeste MG (Edital 10/2026, Contador 1 vaga R$ 5.215,39 e Técnico em Contabilidade 1 vaga, Access, 21/12–04/02/2027, prova 21/03/2027, conteúdo confirmado). Novo por fonte secundária: Prefeitura de Santana da Boa Vista/RS (Contador e Analista de Controle Interno CR, Consesp, 10/12–10/01, prova 31/01/2027). Rio Branco/MT: novo cronograma (16/12–20/01, prova 14/02/2027). Três registros passaram a inscrições encerradas e Guiratinga a abertas.",
+   "ufs": [
+    "MG",
+    "PE",
+    "AM",
+    "GO",
+    "RN",
+    "RR"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Consulplan",
+    "Idecan",
+    "Instituto AOCP",
+    "IBFC",
+    "Fundatec",
+    "IBGP",
+    "Instituto Access",
+    "Consesp",
+    "IDIB/Igeduc/Legatus"
+   ]
+  },
+  {
+   "data": "2026-12-11",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-11T09:55:26Z",
+   "fim": "2026-12-11T09:57:56Z",
+   "ufs_pesquisadas": [
+    "RJ",
+    "CE",
+    "MT",
+    "RS",
+    "PB",
+    "AC"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "quadrix.org.br",
+    "idecan.org.br",
+    "institutoconsulplan.org.br",
+    "institutoaocp.org.br"
+   ],
+   "buscas": 30,
+   "concursos_examinados": 40,
+   "editais_lidos": [],
+   "registros_antes": 182,
+   "registros_depois": 183,
+   "novos": [
+    "camara-itaipava-do-grajau-ma-2026",
+    "camara-senhora-de-oliveira-mg-2026"
+   ],
+   "alterados": [
+    "prefeitura-italva-rj-2026 (novo cronograma, fonte secundária)",
+    "prefeitura-divinolandia-sp-2026 (inscrições abertas)",
+    "prefeitura-de-birigui-sp-sp-2026, prefeitura-lutecia-sp-2026-02 (inscrições encerradas)"
+   ],
+   "removidos": [
+    "camara-municipal-de-tupaciguara-mg-mg-2026 (encerrada sem prova desde 07/12)"
+   ],
+   "confirmados_oficialmente_hoje": [],
+   "pendentes_de_verificacao": [
+    "Italva/RJ: retificação com novo cronograma não lida na fonte oficial",
+    "Itaipava do Grajaú/MA e Senhora de Oliveira/MG: edital oficial e salário",
+    "Santana da Boa Vista/RS e Rio Branco/MT: edital oficial"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)",
+    "institutoacao.com.br, ribeiroamaral.com.br, funatec.org.br: bloqueados pela rede do ambiente (403 no proxy)"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/145dea78fc079a61b1efeebb54bf8207 (versão 57, updated.at 2026-12-11T09:57:56Z)",
+   "github_atualizado": true,
+   "github_commit": "104b48b93307977d018e0249166b94832d6e2fe4",
+   "falhas": [],
+   "nota": "Nenhum edital oficial lido hoje: sites das bancas dos novos registros bloqueados pela rede do ambiente.",
    "ufs": [
     "MG",
     "PE",
