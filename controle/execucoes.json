@@ -2494,28 +2494,27 @@
    "github_atualizado": true,
    "github_commit": "104b48b93307977d018e0249166b94832d6e2fe4",
    "falhas": [],
-   "nota": "Nenhum edital oficial lido hoje: sites das bancas dos novos registros bloqueados pela rede do ambiente.",
+   "nota": "Rodízio RJ, CE, MT, RS, PB, AC. Novos por fonte secundária: Câmara de Itaipava do Grajaú/MA (Contador e Controlador, FUNATEC, 11/12–04/01/2027, prova 17/01/2027) e Câmara de Senhora de Oliveira/MG (Controlador Interno, Ribeiro Amaral, 30/11–28/12, prova 31/01/2027). Italva/RJ: novo cronograma (inscrições até 29/12, prova 14/02/2027). Nenhum edital oficial lido: sites das bancas bloqueados pela rede do ambiente.",
    "ufs": [
-    "MG",
-    "PE",
-    "AM",
-    "GO",
-    "RN",
-    "RR"
+    "RJ",
+    "CE",
+    "MT",
+    "RS",
+    "PB",
+    "AC"
    ],
    "bancas": [
     "Cebraspe",
     "FGV",
     "FCC",
-    "Consulplan",
+    "Quadrix",
     "Idecan",
+    "Consulplan",
     "Instituto AOCP",
-    "IBFC",
-    "Fundatec",
-    "IBGP",
-    "Instituto Access",
-    "Consesp",
-    "IDIB/Igeduc/Legatus"
+    "Vunesp",
+    "Instituto Ação",
+    "Ribeiro Amaral",
+    "FUNATEC"
    ]
   }
  ]
