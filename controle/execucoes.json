@@ -30,7 +30,7 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 18,
+ "proxima_posicao": 24,
  "execucoes": [
   {
    "data": "2026-10-25",
@@ -2515,6 +2515,97 @@
     "Instituto Ação",
     "Ribeiro Amaral",
     "FUNATEC"
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-12T09:55:31Z",
+   "fim": "2026-12-12T09:59:22Z",
+   "ufs_pesquisadas": [
+    "PR",
+    "MA",
+    "MS",
+    "ES",
+    "AL",
+    "RO"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "institutoaocp.org.br",
+    "ibfc.org.br",
+    "idecan.org.br",
+    "institutoconsulplan.org.br",
+    "fundatec.org.br",
+    "quadrix.org.br",
+    "vunesp.com.br"
+   ],
+   "buscas": 30,
+   "concursos_examinados": 45,
+   "editais_lidos": [],
+   "registros_antes": 183,
+   "registros_depois": 188,
+   "novos": [
+    "prefeitura-sao-jose-dos-pinhais-pr-2026",
+    "prefeitura-camara-nova-mamore-ro-2026",
+    "prefeitura-canapi-al-2026",
+    "camara-taboao-da-serra-sp-2026",
+    "prefeitura-penapolis-sp-2026"
+   ],
+   "alterados": [
+    "ipam-porto-velho-ro-2026 (inscrições prorrogadas até 16/12, fonte secundária)",
+    "prefeitura-de-birigui-sp-sp-2026 (Retificação III: inscrições até 07/01/2027, prova 14/02/2027, fonte secundária)",
+    "prefeitura-de-patis-mg-mg-2026 (novo período 18/12–15/01, prova 31/01/2027, fonte secundária)"
+   ],
+   "removidos": [],
+   "confirmados_oficialmente_hoje": [],
+   "pendentes_de_verificacao": [
+    "168 registros sem edital oficial lido (155 fonte secundária, 13 previstos)",
+    "Novos de hoje: São José dos Pinhais/PR, Nova Mamoré/RO, Canapi/AL, Câmara de Taboão da Serra/SP, Penápolis/SP (edital oficial, vagas e salário)",
+    "Prorrogações de IPAM Porto Velho, Birigui e Patis não lidas na fonte oficial",
+    "Câmara de Paranaguá/PR (FAFIPA): verificar se há cargo contábil"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)",
+    "institutoaocp.org.br: site (HTTP 403 na página de concursos)",
+    "avancasp.org.br, ipge.selecao.net.br, glconsultoria.com.br, dhg1h5j42swfq.cloudfront.net: bloqueados pela rede do ambiente (403 no proxy)",
+    "ibgpconcursos.com.br: páginas de concurso sem conteúdo legível (montadas por JavaScript)"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/dea8433a00fa12ee19d698366a659420 (versão 58, updated.at 2026-12-12T09:59:22Z)",
+   "github_atualizado": true,
+   "github_commit": "d8a610f607117e6553894093554ba1a2bd3c3e78",
+   "falhas": [],
+   "nota": "Rodízio PR, MA, MS, ES, AL, RO. Cinco novos por fonte secundária (PCI): São José dos Pinhais/PR (Contador CR, AOCP, 14/12–11/02/2027, prova 04/04/2027), Nova Mamoré/RO (Contador, Controlador Interno e Técnico em Controle Interno, IBGP, 14/12–15/01, prova 21/02/2027), Canapi/AL (Contador, IPGE, 11/12–11/01, prova 07/03/2027), Câmara de Taboão da Serra/SP (Controlador Interno, Avança SP, 11/12–11/01, prova 28/02/2027) e Penápolis/SP (Contador, GL Consultoria, 17/12–13/01, prova 24/01/2027). Prorrogações: IPAM Porto Velho, Birigui; novo período em Patis. Nenhum edital oficial lido.",
+   "ufs": [
+    "PR",
+    "MA",
+    "MS",
+    "ES",
+    "AL",
+    "RO"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Instituto AOCP",
+    "IBFC",
+    "Idecan",
+    "Consulplan",
+    "Fundatec",
+    "Quadrix",
+    "Vunesp",
+    "IBGP",
+    "IPGE",
+    "Avança SP",
+    "GL Consultoria",
+    "Instituto Access",
+    "IBADE",
+    "Cotec",
+    "FAFIPA"
    ]
   }
  ]
