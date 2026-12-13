@@ -30,7 +30,7 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 24,
+ "proxima_posicao": 3,
  "execucoes": [
   {
    "data": "2026-10-25",
@@ -2606,6 +2606,90 @@
     "IBADE",
     "Cotec",
     "FAFIPA"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-13T09:55:34Z",
+   "fim": "2026-12-13T09:58:11Z",
+   "ufs_pesquisadas": [
+    "DF",
+    "SE",
+    "TO",
+    "SP",
+    "BA",
+    "PA"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "quadrix.org.br",
+    "institutoaocp.org.br",
+    "ibfc.org.br",
+    "institutoconsulplan.org.br",
+    "idecan.org.br",
+    "fundatec.org.br"
+   ],
+   "buscas": 30,
+   "concursos_examinados": 40,
+   "editais_lidos": [
+    "https://cdnsite.institutoconsulplan.org.br/concursos/1332/68518e7606954a6c9a5958191762edce.pdf (Porto Firme/MG: sem cargo contábil; não incluído)"
+   ],
+   "registros_antes": 188,
+   "registros_depois": 189,
+   "novos": [
+    "camara-itaperuna-rj-2026",
+    "prefeitura-lucas-do-rio-verde-mt-2026-12",
+    "prefeitura-extrema-mg-2026"
+   ],
+   "alterados": [],
+   "removidos": [
+    "camara-divisa-nova-mg-2026 (prova em 12/12/2026)",
+    "prefeitura-de-montenegro-rs-rs-2026 (prova em 12/12/2026)"
+   ],
+   "confirmados_oficialmente_hoje": [],
+   "pendentes_de_verificacao": [
+    "169 registros sem edital oficial lido (156 fonte secundária, 13 previstos)",
+    "Novos de hoje: Câmara de Itaperuna/RJ, Lucas do Rio Verde/MT, Extrema/MG (cargos, vagas e salário)",
+    "Câmara de Simões Filho/BA: página da Consulplan bloqueada (Cloudflare)",
+    "Três Arroios/RS (Fundatec) e Câmara de Paraíso do Tocantins/TO (ICAP): confirmar se há cargo contábil"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)",
+    "institutoconsulplan.org.br: página do concurso com desafio Cloudflare (HTTP 403); CDN cdnsite.institutoconsulplan.org.br acessível"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/06b63b628def7f2ea58681d0e01a5ace (versão 59, updated.at 2026-12-13T09:58:11Z)",
+   "github_atualizado": true,
+   "github_commit": "ec9d46629546c635dc7a5c3444e38eeae46f5a26",
+   "falhas": [],
+   "nota": "Rodízio DF, SE, TO, SP, BA, PA. Três novos por fonte secundária: Câmara de Itaperuna/RJ (Controlador Interno, Instituto Ação, 04/01–05/02/2027, prova 21/03/2027), Lucas do Rio Verde/MT (Contador CR, Selecon, 16/12–20/01, prova 14/02/2027) e Extrema/MG (Analista de Contabilidade Pública e cargos de controle interno/contabilidade, Consulplan, 10/02–11/03/2027). Dois removidos por prova realizada em 12/12. Edital de Porto Firme/MG lido no CDN da Consulplan: sem cargo contábil.",
+   "ufs": [
+    "DF",
+    "SE",
+    "TO",
+    "SP",
+    "BA",
+    "PA"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Quadrix",
+    "Instituto AOCP",
+    "IBFC",
+    "Consulplan",
+    "Idecan",
+    "Fundatec",
+    "Objetivas",
+    "IBAM",
+    "Instituto Selecon",
+    "Instituto Ação"
    ]
   }
  ]
