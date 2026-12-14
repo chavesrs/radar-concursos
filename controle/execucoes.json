@@ -30,7 +30,7 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 3,
+ "proxima_posicao": 9,
  "execucoes": [
   {
    "data": "2026-10-25",
@@ -2690,6 +2690,112 @@
     "IBAM",
     "Instituto Selecon",
     "Instituto Ação"
+   ]
+  },
+  {
+   "data": "2026-12-14",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-14T09:55:31Z",
+   "fim": "2026-12-14T09:58:54Z",
+   "ufs_pesquisadas": [
+    "SC",
+    "PI",
+    "AP",
+    "MG",
+    "PE",
+    "AM"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "cdnsite.institutoconsulplan.org.br"
+   ],
+   "buscas": 32,
+   "concursos_examinados": 45,
+   "editais_lidos": [
+    "https://cdnsite.institutoconsulplan.org.br/concursos/1305/b2b8f7a304f94306989a2e97c076dd52.pdf (Extrema/MG, Edital nº 1 de 8/12/2026: Analista de Contabilidade Pública confirmado)"
+   ],
+   "registros_antes": 189,
+   "registros_depois": 160,
+   "novos": [],
+   "alterados": [
+    "prefeitura-extrema-mg-2026 (edital oficial lido: cargo Analista de Contabilidade Pública, 3 vagas, R$ 8.301,13, prova 18/04/2027)",
+    "5 registros passaram a 'Inscrições abertas' (início em 14/12): camara-municipal-de-capela-nova-mg-mg-2026, sead-ma-concurso-2-2026, camara-sertaozinho-sp-2026, prefeitura-sao-jose-dos-pinhais-pr-2026, prefeitura-camara-nova-mamore-ro-2026"
+   ],
+   "removidos": [
+    "cgu-affc-2026 (prova em 13/12/2026)",
+    "fjpo-campinas-2026 (prova em 13/12/2026)",
+    "prefeitura-de-porto-feliz-sp-sp-2026 (prova em 13/12/2026)",
+    "prefeitura-de-embauba-sp-sp-2026 (prova em 13/12/2026)",
+    "cremerj-conselho-regional-de-medicina-do-rj-rj-2026 (prova em 13/12/2026)",
+    "prefeitura-de-sao-vicente-de-minas-mg-mg-2026 (prova em 13/12/2026)",
+    "prefeitura-de-sao-joao-del-rei-e-damae-mg-mg-2026 (prova em 13/12/2026)",
+    "saae-de-iconha-es-es-2026 (prova em 13/12/2026)",
+    "prefeitura-de-quedas-do-iguacu-pr-pr-2026 (prova em 13/12/2026)",
+    "prefeitura-de-colinas-rs-rs-2026 (prova em 13/12/2026)",
+    "samasa-de-tres-barras-sc-sc-2026 (prova em 13/12/2026)",
+    "prefeitura-de-luiz-alves-sc-sc-2026 (prova em 13/12/2026)",
+    "camara-municipal-de-joca-marques-pi-pi-2026 (prova em 13/12/2026)",
+    "camara-municipal-de-dom-inocencio-pi-pi-2026 (prova em 13/12/2026)",
+    "monteiro-lobato-sp-2026 (prova em 13/12/2026)",
+    "cref16-rn-2026 (prova em 13/12/2026)",
+    "prefeitura-de-belo-vale-mg-mg-2026 (prova em 13/12/2026)",
+    "prefeitura-suzano-sp-2026 (prova em 13/12/2026)",
+    "prefeitura-pirapozinho-sp-2026 (prova em 13/12/2026)",
+    "prefeitura-nova-padua-rs-2026 (prova em 13/12/2026)",
+    "camara-santa-terezinha-progresso-sc-2026 (prova em 13/12/2026)",
+    "prefeitura-juquia-sp-2026 (prova em 13/12/2026)",
+    "camara-sao-joao-do-piaui-pi-2026 (prova em 13/12/2026)",
+    "camara-piuma-es-2026 (prova em 13/12/2026)",
+    "prefeitura-agronomica-sc-2026 (prova em 13/12/2026)",
+    "prefeitura-floresta-pe-2026 (prova em 13/12/2026)",
+    "prefeitura-ibirama-sc-2026 (prova em 13/12/2026)",
+    "camara-aral-moreira-ms-2026 (prova em 13/12/2026)",
+    "cref22-es-contador-2026 (prova em 13/12/2026)"
+   ],
+   "confirmados_oficialmente_hoje": [
+    "prefeitura-extrema-mg-2026"
+   ],
+   "pendentes_de_verificacao": [
+    "142 registros sem edital oficial lido (129 fonte secundária, 13 previstos)",
+    "Alvinópolis/MG: data da prova divergente entre fontes (24/01 ou 27/01/2027); mantida nula",
+    "Campinas do Sul/RS (Fundatec 006/2026, inscrições até 14/12): não confirmado cargo contábil; não incluído",
+    "Osasco/SP (Vunesp 003/2026): lista de cargos sem contador nas fontes; não incluído"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/6b71b3028e650c187aefb6d936c730e9 (versão 60, updated.at 2026-12-14T09:58:35Z)",
+   "github_atualizado": true,
+   "github_commit": "a937088d0cfb6e0dce3c6639c5ca637717236adf",
+   "falhas": [],
+   "nota": "Rodízio SC, PI, AP, MG, PE, AM. Nenhum concurso novo. Extrema/MG confirmado no edital oficial (CDN Consulplan): Analista de Contabilidade Pública, 3 vagas, R$ 8.301,13, inscrições 10/02–11/03/2027, prova 18/04/2027. 29 registros removidos por prova realizada em 13/12/2026 (incluindo CGU AFFC). Cinco registros abriram inscrições hoje.",
+   "ufs": [
+    "SC",
+    "PI",
+    "AP",
+    "MG",
+    "PE",
+    "AM"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Quadrix",
+    "Instituto AOCP",
+    "IBFC",
+    "Consulplan",
+    "Idecan",
+    "Fundatec",
+    "Instituto Access",
+    "FAFIPA",
+    "AMEOSC",
+    "AMAUC"
    ]
   }
  ]
