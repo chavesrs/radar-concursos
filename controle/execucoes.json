@@ -30,7 +30,7 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 9,
+ "proxima_posicao": 15,
  "execucoes": [
   {
    "data": "2026-10-25",
@@ -2796,6 +2796,88 @@
     "FAFIPA",
     "AMEOSC",
     "AMAUC"
+   ]
+  },
+  {
+   "data": "2026-12-15",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-15T09:55:24Z",
+   "fim": "2026-12-15T09:58:07Z",
+   "ufs_pesquisadas": [
+    "GO",
+    "RN",
+    "RR",
+    "RJ",
+    "CE",
+    "MT"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "idecan.org.br",
+    "institutoconsulplan.org.br",
+    "vunesp.com.br",
+    "quadrix.org.br"
+   ],
+   "buscas": 32,
+   "concursos_examinados": 45,
+   "editais_lidos": [],
+   "registros_antes": 160,
+   "registros_depois": 164,
+   "novos": [
+    "camara-natividade-da-serra-sp-2026",
+    "prefeitura-paicandu-pr-2026",
+    "iffluminense-rj-2026",
+    "prefeitura-sao-francisco-de-goias-go-2026"
+   ],
+   "alterados": [
+    "prefeitura-anchieta-es-2026 e cetesb-analista-administrativo-contabilidade-2026: passaram a 'Inscrições encerradas' (fim em 14/12; prova 21/02/2027)",
+    "3 registros passaram a 'Inscrições abertas' (início em 15/12): prefeitura-itapema-sc-2026, prefeitura-vitoria-das-missoes-rs-2026, prefeitura-saudades-sc-2026"
+   ],
+   "removidos": [],
+   "confirmados_oficialmente_hoje": [],
+   "pendentes_de_verificacao": [
+    "146 registros sem edital oficial lido (133 fonte secundária, 13 previstos)",
+    "Novos de hoje (fonte secundária): Câmara de Natividade da Serra/SP, Paiçandu/PR (salário do Contador), IFFluminense/RJ (salário do Contador), São Francisco de Goiás/GO (data da prova)",
+    "CRC-PE (Quadrix): edital oficial não lido",
+    "SOP-CE (Instituto Avalia): fontes divergem entre concurso e seleção temporária; não incluído"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)",
+    "www.aplicativa.net.br: bloqueio da rede (CONNECT 403)"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/2b637343b068989d9e2294c748fa33cd (versão 61, updated.at 2026-12-15T09:57:48Z)",
+   "github_atualizado": true,
+   "github_commit": "3016f019f88984c0f6f1b38ba6b46322fa56bee3",
+   "falhas": [],
+   "nota": "Rodízio GO, RN, RR, RJ, CE, MT. Quatro novos por fonte secundária: Câmara de Natividade da Serra/SP (Controlador Interno, Aplicativa, 15/12–05/01, prova 17/01/2027), Paiçandu/PR (Contador, Unicampo, 23/12–08/01, prova 24/01/2027), IFFluminense/RJ (Contador, 5 vagas, AOCP, 15/12–18/01, prova 04/04/2027) e São Francisco de Goiás/GO (Analista de Controle Interno, Versátil, 07/12–07/01, prova 14/02/2027). Nenhum edital oficial lido hoje. FURB/SC (contador temporário) e Jacinto Machado/SC (processos seletivos) ignorados.",
+   "ufs": [
+    "GO",
+    "RN",
+    "RR",
+    "RJ",
+    "CE",
+    "MT"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Quadrix",
+    "Instituto AOCP",
+    "IBFC",
+    "Consulplan",
+    "Idecan",
+    "Fundatec",
+    "Aplicativa",
+    "Instituto Unicampo",
+    "Versátil Soluções",
+    "Instituto Avalia"
    ]
   }
  ]
