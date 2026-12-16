@@ -30,7 +30,7 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 15,
+ "proxima_posicao": 21,
  "execucoes": [
   {
    "data": "2026-10-25",
@@ -2878,6 +2878,88 @@
     "Instituto Unicampo",
     "Versátil Soluções",
     "Instituto Avalia"
+   ]
+  },
+  {
+   "data": "2026-12-16",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-16T09:55:37Z",
+   "fim": "2026-12-16T09:58:59Z",
+   "ufs_pesquisadas": [
+    "RS",
+    "PB",
+    "AC",
+    "PR",
+    "MA",
+    "MS"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "institutoconsulplan.org.br (CDN de PDFs)"
+   ],
+   "buscas": 32,
+   "concursos_examinados": 40,
+   "editais_lidos": [
+    "https://cdnsite.institutoconsulplan.org.br/concursos/1334/2e07247968e04f4bbd7f4c4166bae3dd.pdf",
+    "https://jundiai.sp.gov.br/noticias/2026/10/29/iprejun-abre-concurso-publico-para-cargos-de-niveis-medio-e-superior-inscricoes-comecam-em-16-de-novembro/"
+   ],
+   "registros_antes": 164,
+   "registros_depois": 166,
+   "novos": [
+    "prefeitura-borborema-sp-2026-12",
+    "iprejun-jundiai-sp-2026"
+   ],
+   "alterados": [
+    "prefeitura-de-alvinopolis-mg-mg-2026: Edital oficial lido (Consulplan, Contador, 1 vaga, R$ 3.445,18, prova 24/01/2027, conteúdo confirmado); inscrições encerradas em 15/12",
+    "prefeitura-anchieta-es-2026: 3ª retificação prorrogou inscrições até 21/12/2026 (reaberto como Inscrições abertas)",
+    "prefeitura-guaratingueta-sp-2026 e prefeitura-vargem-grande-do-sul-sp-2026: passaram a 'Inscrições encerradas' (fim em 15/12)",
+    "3 registros passaram a 'Inscrições abertas' (início em 16/12): lagoa-santa-mg-2026, prefeitura-camara-rio-branco-mt-2026, prefeitura-lucas-do-rio-verde-mt-2026-12"
+   ],
+   "removidos": [],
+   "confirmados_oficialmente_hoje": [
+    "prefeitura-de-alvinopolis-mg-mg-2026"
+   ],
+   "pendentes_de_verificacao": [
+    "147 registros sem edital oficial lido (134 fonte secundária, 13 previstos)",
+    "IPREJUN/Jundiaí: página oficial da Prefeitura lida, mas edital/conteúdo programático não (Vunesp 403)",
+    "Borborema/SP: salário do Controlador Interno não informado na fonte"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/614314381f948ee724ef49536753111e (versão 62, updated.at 2026-12-16T09:58:40Z)",
+   "github_atualizado": true,
+   "github_commit": "7e3449e523db73a5690e4ccff5afab74a02f3042",
+   "falhas": [],
+   "nota": "Rodízio RS, PB, AC, PR, MA, MS. Edital oficial de Alvinópolis/MG lido (PDF Consulplan). Dois novos: Borborema/SP (Controlador Interno, ABCP, 15/12–18/01, prova 31/01/2027) e IPREJUN/Jundiaí-SP (Analista – Ciências Contábeis, Vunesp, R$ 15.123,99, inscrições encerradas em 15/12, prova 21/02/2027). Anchieta/ES prorrogado até 21/12. Ignorados: FAMESP (processos seletivos), Bálsamo/SP (prova já realizada), Manausprev (prova 06/12 já realizada).",
+   "ufs": [
+    "RS",
+    "PB",
+    "AC",
+    "PR",
+    "MA",
+    "MS"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Fundatec",
+    "Instituto AOCP",
+    "Idecan",
+    "Consulplan",
+    "Quadrix",
+    "IBFC",
+    "Objetivas",
+    "Legalle",
+    "La Salle",
+    "IDCAP",
+    "ABCP"
    ]
   }
  ]
