@@ -30,7 +30,7 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 21,
+ "proxima_posicao": 0,
  "execucoes": [
   {
    "data": "2026-10-25",
@@ -2960,6 +2960,92 @@
     "La Salle",
     "IDCAP",
     "ABCP"
+   ]
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-17T09:55:29Z",
+   "fim": "2026-12-17T09:58:04Z",
+   "ufs_pesquisadas": [
+    "ES",
+    "AL",
+    "RO",
+    "DF",
+    "SE",
+    "TO"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "fundatec.org.br",
+    "institutoaocp.org.br",
+    "idecan.org.br",
+    "institutoconsulplan.org.br",
+    "quadrix.org.br",
+    "ibfc.org.br"
+   ],
+   "buscas": 30,
+   "concursos_examinados": 42,
+   "editais_lidos": [],
+   "registros_antes": 166,
+   "registros_depois": 169,
+   "novos": [
+    "ses-df-especialista-contador-2026",
+    "prefeitura-ouro-verde-sp-2026-12",
+    "prefeitura-ponte-branca-mt-2026"
+   ],
+   "alterados": [
+    "ipam-porto-velho-ro-2026 e prefeitura-inubia-paulista-sp-2026: passaram a 'Inscrições encerradas' (fim em 16/12)",
+    "prefeitura-de-santa-luzia-mg-mg-2026 e prefeitura-penapolis-sp-2026: passaram a 'Inscrições abertas' (início em 17/12)"
+   ],
+   "removidos": [],
+   "confirmados_oficialmente_hoje": [],
+   "pendentes_de_verificacao": [
+    "150 registros sem edital oficial lido (137 fonte secundária, 13 previstos)",
+    "Novos de hoje (fonte secundária): SES/DF Especialista em Saúde – Contador (edital Cebraspe não lido), Ouro Verde/SP e Ponte Branca/MT (salário do cargo)",
+    "IPREJUN/Jundiaí: edital/conteúdo programático não lido (Vunesp 403)"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)",
+    "w2consultores.com.br: bloqueio da rede (CONNECT 403)",
+    "cebraspe.org.br/concursos/ses_df_26_especialista: página montada por JavaScript, sem conteúdo (ferramenta)",
+    "cdnsite.institutoconsulplan.org.br/concursos/1337 (CREMERJ): resposta XML de erro em vez do PDF (site)"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/ae5d0f388a78f717de3886f53079ff46 (versão 63, updated.at 2026-12-17T09:57:48Z)",
+   "github_atualizado": true,
+   "github_commit": "4db85383e5e5df628c7acfd547f2daea84ecd191",
+   "falhas": [],
+   "nota": "Rodízio ES, AL, RO, DF, SE, TO. Três novos por fonte secundária (PCI): SES/DF Especialista em Saúde – Contador (Cebraspe, 10 vagas, R$ 4.191,37, inscrições 17/02–09/03/2027, prova 02/05/2027), Ouro Verde/SP (Contador, cadastro reserva, GL Consultoria, 16–28/12, prova 17/01/2027) e Ponte Branca/MT (Contador 1 vaga; Controlador Interno CR, W2, 22/12–20/01, prova 31/01/2027). Nenhum edital oficial lido hoje. Ignorados: Vale Verde/RS, Quartel Geral/MG e CIMVAP/PR (processos seletivos), Porto Alegre (residência técnica), CREMERJ (prova em 13/12 já realizada). Piratini/RS: reabertura só para Mecânico; registro mantido.",
+   "ufs": [
+    "ES",
+    "AL",
+    "RO",
+    "DF",
+    "SE",
+    "TO"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Fundatec",
+    "Instituto AOCP",
+    "Idecan",
+    "Consulplan",
+    "Quadrix",
+    "IBFC",
+    "Objetivas",
+    "Legalle",
+    "La Salle",
+    "GL Consultoria",
+    "W2 Consultores",
+    "ICAP",
+    "Instituto Access"
    ]
   }
  ]
