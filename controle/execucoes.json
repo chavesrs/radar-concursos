@@ -30,7 +30,7 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 0,
+ "proxima_posicao": 6,
  "execucoes": [
   {
    "data": "2026-10-25",
@@ -3046,6 +3046,100 @@
     "W2 Consultores",
     "ICAP",
     "Instituto Access"
+   ]
+  },
+  {
+   "data": "2026-12-18",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-18T09:55:33Z",
+   "fim": "2026-12-18T09:58:02Z",
+   "ufs_pesquisadas": [
+    "SP",
+    "BA",
+    "PA",
+    "SC",
+    "PI",
+    "AP"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "quadrix.org.br",
+    "idecan.org.br",
+    "institutoconsulplan.org.br"
+   ],
+   "buscas": 30,
+   "concursos_examinados": 48,
+   "editais_lidos": [
+    "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/29582BC62A13FD862BA0FFE2D89813A2BEB0F5DD4495BC075461626A3F363468.html",
+    "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/4F4C37F02538CAF6DF5357742DE81C76A8BDBB1029C9F3095BD37E31205D3A4A.html",
+    "https://cdnsite.institutoconsulplan.org.br/concursos/1331/555360588c374dd5a5ef8499bf2f01d7.pdf"
+   ],
+   "registros_antes": 169,
+   "registros_depois": 172,
+   "novos": [
+    "prefeitura-sao-juliao-pi-2026",
+    "camara-celso-ramos-sc-2026",
+    "ifpa-pa-tae-2026"
+   ],
+   "alterados": [
+    "crp05-rj-contador-2026, camara-cachoeiro-de-itapemirim-es-2026 e sp-aguas-analista-economico-financeira-2026: passaram a 'Inscrições encerradas' (fim em 17/12)",
+    "prefeitura-de-patis-mg-mg-2026: passou a 'Inscrições abertas' (início em 18/12)"
+   ],
+   "removidos": [],
+   "confirmados_oficialmente_hoje": [],
+   "pendentes_de_verificacao": [
+    "153 registros sem edital oficial lido (140 fonte secundária, 13 previstos)",
+    "Novos de hoje (fonte secundária): São Julião/PI, Câmara de Celso Ramos/SC, IFPA (salário e data da prova a confirmar)"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/55acaef423db3c8ff7c1b8060a04c552 (versão 64, updated.at 2026-12-18T09:57:46Z)",
+   "github_atualizado": true,
+   "github_commit": "7aebee37cc4b62245815e85a4b86790240618d74",
+   "falhas": [],
+   "nota": "Rodízio SP, BA, PA, SC, PI, AP. Três novos por fonte secundária: São Julião/PI (Contador, IBED, reabertura 22/12–22/01, prova 14/03/2027), Câmara de Celso Ramos/SC (Controlador Interno, Aprender SC, até 15/01, prova 14/02/2027) e IFPA (Contador e Auditor, AOCP, inscrições encerradas, prova prevista 20/12/2026). Três editais oficiais lidos, todos com prova já realizada e por isso não incluídos: CGU AFFC (Cebraspe, prova 13/12/2026), Câmara de Ponta Porã/MS (Cebraspe, prova 01/11/2026) e CIDENNF/RJ (Consulplan, gabarito 19/10/2026).",
+   "ufs": [
+    "SP",
+    "BA",
+    "PA",
+    "SC",
+    "PI",
+    "AP"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Fundatec",
+    "IBFC",
+    "Instituto AOCP",
+    "Quadrix",
+    "Idecan",
+    "Consulplan",
+    "IBGP",
+    "FUNDEP",
+    "Instituto Access",
+    "Consulpam",
+    "IDIB",
+    "Fafipa",
+    "Avança SP",
+    "IBAM",
+    "Legatus",
+    "Unoesc",
+    "Amauc",
+    "Instituto Dom",
+    "IASPE",
+    "IBED",
+    "Aprender SC"
    ]
   }
  ]
