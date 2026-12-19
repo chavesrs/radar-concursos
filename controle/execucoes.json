@@ -30,7 +30,7 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 6,
+ "proxima_posicao": 12,
  "execucoes": [
   {
    "data": "2026-10-25",
@@ -3113,6 +3113,99 @@
     "SC",
     "PI",
     "AP"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Fundatec",
+    "IBFC",
+    "Instituto AOCP",
+    "Quadrix",
+    "Idecan",
+    "Consulplan",
+    "IBGP",
+    "FUNDEP",
+    "Instituto Access",
+    "Consulpam",
+    "IDIB",
+    "Fafipa",
+    "Avança SP",
+    "IBAM",
+    "Legatus",
+    "Unoesc",
+    "Amauc",
+    "Instituto Dom",
+    "IASPE",
+    "IBED",
+    "Aprender SC"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-19T09:55:46Z",
+   "fim": "2026-12-19T09:59:57Z",
+   "ufs_pesquisadas": [
+    "MG",
+    "PE",
+    "AM",
+    "GO",
+    "RN",
+    "RR"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "quadrix.org.br",
+    "idecan.org.br",
+    "institutoconsulplan.org.br"
+   ],
+   "buscas": 32,
+   "concursos_examinados": 45,
+   "editais_lidos": [],
+   "registros_antes": 172,
+   "registros_depois": 178,
+   "novos": [
+    "camara-aluminio-sp-2026",
+    "bertprev-bertioga-sp-2026",
+    "prefeitura-franca-sp-2026-12",
+    "prefeitura-capela-do-alto-sp-2026",
+    "prefeitura-sorocaba-sp-2026-12",
+    "camara-afonso-bezerra-rn-2026"
+   ],
+   "alterados": [
+    "prefeitura-sede-nova-rs-2026: passou a 'Inscrições encerradas' (fim em 18/12)"
+   ],
+   "removidos": [],
+   "confirmados_oficialmente_hoje": [],
+   "pendentes_de_verificacao": [
+    "159 registros sem edital oficial lido (146 fonte secundária, 13 previstos)",
+    "Novos de hoje (fonte secundária): salário por cargo a confirmar em BERTPREV, Franca, Capela do Alto, Sorocaba e Afonso Bezerra; vagas de Contador em Franca (cadastro reserva) e Capela do Alto"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)",
+    "acheconcursos.com.br: rede (CONNECT 403)"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/a224dbe05d2b14f473034e1362af2c81 (versão 65, updated.at 2026-12-19T09:59:36Z)",
+   "github_atualizado": true,
+   "github_commit": "dc28c017638736bb3add1f976c6d15dd999b9767",
+   "falhas": [],
+   "nota": "Rodízio MG, PE, AM, GO, RN, RR. Seis novos por fonte secundária (PCI e agregadores): Câmara de Alumínio/SP (Contador, Vunesp, R$ 6.890, inscrições 11/01–22/02, prova 11/04/2027), BERTPREV/Bertioga-SP (Contador e Técnico em Contabilidade, RBO, 22/12–26/01, prova 07/03/2027), Franca/SP (Contador cadastro reserva, IBAM, até 18/01, prova 28/02/2027), Capela do Alto/SP (Contador, Consulpam, até 08/01, prova 21/02/2027), Sorocaba/SP (Controlador Interno, FCC, 06/01–12/02, prova 04/04/2027) e Câmara de Afonso Bezerra/RN (Analista de Controle Interno, FUNVAPI, até 18/01, prova 31/01/2027). Nenhum edital oficial lido hoje. Demais achados das buscas já constavam da lista.",
+   "ufs": [
+    "MG",
+    "PE",
+    "AM",
+    "GO",
+    "RN",
+    "RR"
    ],
    "bancas": [
     "Cebraspe",
