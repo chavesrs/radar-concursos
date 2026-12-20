@@ -30,7 +30,7 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 12,
+ "proxima_posicao": 18,
  "execucoes": [
   {
    "data": "2026-10-25",
@@ -3206,6 +3206,99 @@
     "GO",
     "RN",
     "RR"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Fundatec",
+    "IBFC",
+    "Instituto AOCP",
+    "Quadrix",
+    "Idecan",
+    "Consulplan",
+    "IBGP",
+    "FUNDEP",
+    "Instituto Access",
+    "Consulpam",
+    "IDIB",
+    "Fafipa",
+    "Avança SP",
+    "IBAM",
+    "Legatus",
+    "Unoesc",
+    "Amauc",
+    "Instituto Dom",
+    "IASPE",
+    "IBED",
+    "Aprender SC"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-20T09:55:30Z",
+   "fim": "2026-12-20T09:58:21Z",
+   "ufs_pesquisadas": [
+    "RJ",
+    "CE",
+    "MT",
+    "RS",
+    "PB",
+    "AC"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "quadrix.org.br",
+    "institutoconsulplan.org.br",
+    "idecan.org.br"
+   ],
+   "buscas": 30,
+   "concursos_examinados": 52,
+   "editais_lidos": [
+    "https://conhecimento.fgv.br/sites/default/files/concursos/edital-retificado-tjpb_11.11.pdf",
+    "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf",
+    "https://cdnsite.institutoconsulplan.org.br/concursos/1317/2681128237564ab8aa9e06ae626fe973.pdf"
+   ],
+   "registros_antes": 178,
+   "registros_depois": 176,
+   "novos": [],
+   "alterados": [
+    "tjpb-analista-contab-2026: edital retificado relido na FGV (5 vagas, R$ 7.526,14, prova 24/01/2027 confirmadas); verificado_em = 2026-12-20"
+   ],
+   "removidos": [
+    "ijui-rs-2026: prova em 19/12/2026",
+    "prefeitura-guabiju-rs-2026: prova em 19/12/2026"
+   ],
+   "confirmados_oficialmente_hoje": [
+    "tjpb-analista-contab-2026"
+   ],
+   "pendentes_de_verificacao": [
+    "157 registros sem edital oficial lido (144 fonte secundária, 13 previstos)"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/2350a50d1c41e96c64976e92f3f3ebbc (versão 66, updated.at 2026-12-20T09:58:02Z)",
+   "github_atualizado": true,
+   "github_commit": "042cc7ce701c02c512298e3e34ea1f28ea756ad0",
+   "falhas": [],
+   "nota": "Rodízio RJ, CE, MT, RS, PB, AC. Nenhum concurso novo incluído. Três documentos oficiais lidos: edital retificado do TJPB (FGV), que confirmou o registro existente; minuta do edital Receita Federal 2026 (FGV; AFRFB 30 vagas e ATRFB 116, inscrições 21/12/2026–04/02/2027), não incluída por ser minuta e por cobrar Contabilidade Geral e auditoria privada, não Contabilidade Pública/AFO; e edital de Bálsamo/SP (Consulplan; Contador e Controlador Interno), não incluído porque a prova foi em 27/09/2026. Descartados das notícias da PCI: FURB/SC (processo seletivo temporário), Jucurutu/RN (prova de Contador já realizada em 06/12) e demais processos seletivos. Removidos Ijuí/RS e Guabiju/RS (prova em 19/12).",
+   "ufs": [
+    "RJ",
+    "CE",
+    "MT",
+    "RS",
+    "PB",
+    "AC"
    ],
    "bancas": [
     "Cebraspe",
