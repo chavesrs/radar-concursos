@@ -30,26 +30,8 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 18,
+ "proxima_posicao": 24,
  "execucoes": [
-  {
-   "data": "2026-10-25",
-   "tipo": "tarefa diária",
-   "inicio": "2026-10-25T09:56:00Z",
-   "fim": "2026-10-25T10:02:52Z",
-   "ufs_pesquisadas": null,
-   "registros_antes": 25,
-   "registros_depois": 113,
-   "novos": 88,
-   "alterados": null,
-   "removidos": 0,
-   "painel_atualizado": true,
-   "github_atualizado": false,
-   "falhas": [
-    "Execução feita com a versão anterior do prompt, que não gravava no GitHub."
-   ],
-   "nota": "Anterior a este controle: UFs pesquisadas e registros alterados não foram registrados."
-  },
   {
    "data": "2026-10-25",
    "tipo": "sincronização manual",
@@ -3299,6 +3281,112 @@
     "RS",
     "PB",
     "AC"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Fundatec",
+    "IBFC",
+    "Instituto AOCP",
+    "Quadrix",
+    "Idecan",
+    "Consulplan",
+    "IBGP",
+    "FUNDEP",
+    "Instituto Access",
+    "Consulpam",
+    "IDIB",
+    "Fafipa",
+    "Avança SP",
+    "IBAM",
+    "Legatus",
+    "Unoesc",
+    "Amauc",
+    "Instituto Dom",
+    "IASPE",
+    "IBED",
+    "Aprender SC"
+   ]
+  },
+  {
+   "data": "2026-12-21",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-21T09:55:37Z",
+   "fim": "2026-12-21T09:58:46Z",
+   "ufs_pesquisadas": [
+    "PR",
+    "MA",
+    "MS",
+    "ES",
+    "AL",
+    "RO"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "quadrix.org.br",
+    "institutoconsulplan.org.br",
+    "idecan.org.br"
+   ],
+   "buscas": 30,
+   "concursos_examinados": 48,
+   "editais_lidos": [
+    "https://cdnsite.institutoconsulplan.org.br/concursos/1337/337e753b4a834b4ba9de5a728159457b.pdf"
+   ],
+   "registros_antes": 176,
+   "registros_depois": 159,
+   "novos": [],
+   "alterados": [
+    "camara-aguas-frias-sc-2026, prefeitura-iepe-sp-2026, prefeitura-sete-barras-sp-2026: inscrições encerradas em 20/12",
+    "camara-campo-limpo-de-goias-go-2026, if-sudeste-mg-tae-2026: inscrições abertas (início alcançado)"
+   ],
+   "removidos": [
+    "sefaz-sp-apofp-2026: prova em 20/12/2026",
+    "camara-cristalina-go-2026: prova em 20/12/2026",
+    "saae-de-pirapora-mg-mg-2026: prova em 20/12/2026",
+    "camara-municipal-de-lambari-mg-mg-2026: prova em 20/12/2026",
+    "ufba-universidade-federal-da-bahia-ba-2026: prova em 20/12/2026",
+    "prefeitura-de-itapororoca-pb-pb-2026: prova em 20/12/2026",
+    "prefeitura-de-ferreiros-pe-pe-2026: prova em 20/12/2026",
+    "camara-matos-costa-sc-2026: prova em 20/12/2026",
+    "camara-cuiaba-mt-2026: prova em 20/12/2026",
+    "prefeitura-cunha-sp-2026: prova em 20/12/2026",
+    "camara-portel-pa-2026: prova em 20/12/2026",
+    "sefaz-al-afte-2026: prova em 20/12/2026",
+    "camara-sete-barras-sp-2026: prova em 20/12/2026",
+    "camara-aracruz-es-2026: prova em 20/12/2026",
+    "prefeitura-piratini-rs-2026: prova em 20/12/2026",
+    "camara-arvoredo-sc-2026: prova em 20/12/2026",
+    "ifpa-pa-tae-2026: prova em 20/12/2026"
+   ],
+   "confirmados_oficialmente_hoje": [],
+   "pendentes_de_verificacao": [
+    "142 registros sem edital oficial lido (129 fonte secundária, 13 previstos)"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)",
+    "cdnsite.institutoconsulplan.org.br/concursos/1337/c62122d38c664b599d6e966ea19948de.pdf: arquivo inexistente (404)"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/fc23740226fc9e9cef63e53ad6f98cc7 (versão 67, updated.at 2026-12-21T09:58:26Z)",
+   "github_atualizado": true,
+   "github_commit": "932217c3a28dcc9402d1588ce85b7f2d8070157a",
+   "falhas": [],
+   "nota": "Rodízio PR, MA, MS, ES, AL, RO. Nenhum concurso novo incluído. Lido o edital oficial do CREMERJ nº 1/2026 (Consulplan; Contador R$ 7.765,48, Analista de Controle Interno e Analista Contábil R$ 6.084,46), não incluído porque a prova foi em 13/12/2026. Paraíso das Águas/MS descartado (prova em 22/11). Demais achados das buscas (Paranaguá, Sertãozinho, COREN-SP, SEAD-MA, Rio Grande da Serra, São Miguel dos Milagres, Birigui, IFG, Adolfo etc.) já estavam na lista; sem prorrogações encontradas. PCI sem novidades. Removidos 17 registros com prova em 20/12; 3 encerrados.",
+   "ufs": [
+    "PR",
+    "MA",
+    "MS",
+    "ES",
+    "AL",
+    "RO"
    ],
    "bancas": [
     "Cebraspe",
