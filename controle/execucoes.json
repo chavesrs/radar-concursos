@@ -30,22 +30,8 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 24,
+ "proxima_posicao": 3,
  "execucoes": [
-  {
-   "data": "2026-10-25",
-   "tipo": "sincronização manual",
-   "ufs_pesquisadas": [],
-   "registros_antes": 113,
-   "registros_depois": 113,
-   "novos": 0,
-   "alterados": 113,
-   "removidos": 0,
-   "painel_atualizado": true,
-   "github_atualizado": true,
-   "falhas": [],
-   "nota": "GitHub sincronizado com o painel e acrescidos os campos nivel_confirmacao, fonte_oficial, verificado_em e edital. Nenhuma pesquisa nova: só 3 registros têm conferência em fonte oficial."
-  },
   {
    "data": "2026-10-25",
    "tipo": "inclusão manual",
@@ -3387,6 +3373,99 @@
     "ES",
     "AL",
     "RO"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Fundatec",
+    "IBFC",
+    "Instituto AOCP",
+    "Quadrix",
+    "Idecan",
+    "Consulplan",
+    "IBGP",
+    "FUNDEP",
+    "Instituto Access",
+    "Consulpam",
+    "IDIB",
+    "Fafipa",
+    "Avança SP",
+    "IBAM",
+    "Legatus",
+    "Unoesc",
+    "Amauc",
+    "Instituto Dom",
+    "IASPE",
+    "IBED",
+    "Aprender SC"
+   ]
+  },
+  {
+   "data": "2026-12-22",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-22T09:55:31Z",
+   "fim": "2026-12-22T09:58:13Z",
+   "ufs_pesquisadas": [
+    "DF",
+    "SE",
+    "TO",
+    "SP",
+    "BA",
+    "PA"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "quadrix.org.br",
+    "institutoconsulplan.org.br",
+    "idecan.org.br"
+   ],
+   "buscas": 30,
+   "concursos_examinados": 55,
+   "editais_lidos": [
+    "https://www.ba.gov.br/pge/sites/site-pge/files/2026-12/EDITAL%20DE%20ABERTURA%20-%20ANALISTA%20E%20ASSISTENTE%20DE%20PROCURADORIA.pdf"
+   ],
+   "registros_antes": 159,
+   "registros_depois": 162,
+   "novos": [
+    "prefeitura-sambaiba-ma-2026: Contador e Técnico em Contabilidade (ICAP), inscrições 23/12/2026–23/01/2027, fonte secundária",
+    "prefeitura-gastao-vidigal-sp-2026: Contador (Instituto Aplicativa), inscrições 12–19/01/2027, fonte secundária",
+    "camara-matos-costa-sc-2026: restaurado (removido em 21/12 por prova em 20/12; inscrições reabertas até 08/01/2027 e prova remarcada para 31/01/2027), fonte secundária"
+   ],
+   "alterados": [
+    "inscrições encerradas em 21/12: camara-municipal-de-quatro-barras-pr-pr-2026, prefeitura-anchieta-es-2026, prefeitura-muqui-es-2026, saae-aguas-de-lindoia-sp-2026, prefeitura-adolfo-sp-2026, crf-mg-2026, unitau-sp-2026",
+    "inscrições abertas (início alcançado): prefeitura-ponte-branca-mt-2026, prefeitura-sao-juliao-pi-2026, bertprev-bertioga-sp-2026"
+   ],
+   "removidos": [],
+   "confirmados_oficialmente_hoje": [],
+   "pendentes_de_verificacao": [
+    "145 registros sem edital oficial lido (132 fonte secundária, 13 previstos)"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/e7ecbdb613700675a114d26f36bbcbda (versão 68, updated.at 2026-12-22T09:57:55Z)",
+   "github_atualizado": true,
+   "github_commit": "a9c11cbe10e720b5b3a8b40d2bd77490761a83c1",
+   "falhas": [
+    "Correção: camara-matos-costa-sc-2026 tinha sido removido em 21/12 com base na prova de 20/12, mas as inscrições foram reabertas e a prova remarcada; registro restaurado hoje."
+   ],
+   "nota": "Rodízio DF, SE, TO, SP, BA, PA. Novos: Sambaíba/MA e Gastão Vidigal/SP (PCI); Câmara de Matos Costa/SC restaurada após reabertura. Lido o edital oficial da PGE-BA (FCC; Analista de Procuradoria – Apoio Calculista, 26 vagas, aberto a Ciências Contábeis; inscrições 11/01–19/02/2027; prova 24/04/2027), não incluído: o conteúdo é de matemática financeira, estatística e direito, sem Contabilidade Pública/AFO (só um tópico de finanças públicas). Piratini/RS: reabertura só para Mecânico; Contador já fez prova em 20/12. Demais achados (Alumínio, Caratinga, Serranos, Simões Filho, CRC-PE, COREN-SP, SEAD-MA, Itupeva, Maxaranguape) já estavam na lista; sem prorrogações encontradas.",
+   "ufs": [
+    "DF",
+    "SE",
+    "TO",
+    "SP",
+    "BA",
+    "PA"
    ],
    "bancas": [
     "Cebraspe",
