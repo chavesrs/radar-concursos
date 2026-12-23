@@ -30,22 +30,8 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 3,
+ "proxima_posicao": 9,
  "execucoes": [
-  {
-   "data": "2026-10-25",
-   "tipo": "inclusão manual",
-   "ufs_pesquisadas": [],
-   "registros_antes": 113,
-   "registros_depois": 114,
-   "novos": 1,
-   "alterados": 0,
-   "removidos": 0,
-   "painel_atualizado": true,
-   "github_atualizado": true,
-   "falhas": [],
-   "nota": "Incluída a Câmara Municipal de Ponta Porã (MS), Contador, Cebraspe, apontada pelo Renato. Inscrições encerradas em 01/10; prova em 01/11."
-  },
   {
    "data": "2026-10-26",
    "tipo": "tarefa diária",
@@ -3466,6 +3452,99 @@
     "SP",
     "BA",
     "PA"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Fundatec",
+    "IBFC",
+    "Instituto AOCP",
+    "Quadrix",
+    "Idecan",
+    "Consulplan",
+    "IBGP",
+    "FUNDEP",
+    "Instituto Access",
+    "Consulpam",
+    "IDIB",
+    "Fafipa",
+    "Avança SP",
+    "IBAM",
+    "Legatus",
+    "Unoesc",
+    "Amauc",
+    "Instituto Dom",
+    "IASPE",
+    "IBED",
+    "Aprender SC"
+   ]
+  },
+  {
+   "data": "2026-12-23",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-23T09:55:41Z",
+   "fim": "2026-12-23T09:59:03Z",
+   "ufs_pesquisadas": [
+    "PI",
+    "AP",
+    "MG",
+    "PE",
+    "AM",
+    "GO"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "quadrix.org.br",
+    "institutoconsulplan.org.br",
+    "idecan.org.br"
+   ],
+   "buscas": 30,
+   "concursos_examinados": 60,
+   "editais_lidos": [],
+   "registros_antes": 162,
+   "registros_depois": 168,
+   "novos": [
+    "prefeitura-campina-grande-pb-2026: Contador e Analista de Planejamento e Orçamento (Idecan), inscrições reabertas até 20/01/2027, fonte secundária",
+    "prefeitura-coxilha-rs-2026: Contador (Fundatec), inscrições até 18/01/2027, fonte secundária",
+    "prefeitura-hulha-negra-rs-2026: Contador e Analista de Controle Interno (Fundatec), inscrições até 01/02/2027, fonte secundária",
+    "camara-bom-jesus-dos-perdoes-sp-2026: Contador Legislativo (Consesp), inscrições 11–31/01/2027, fonte secundária",
+    "sertprev-sertaozinho-sp-2026: Contador (Avança SP), inscrições até 25/01/2027, fonte secundária",
+    "camara-cuiaba-mt-2026: restaurado (removido em 21/12 por prova em 20/12; Retificação nº 05 reabre inscrições de 28/12/2026 a 20/01/2027 e remarca a prova para 21/02/2027), fonte secundária"
+   ],
+   "alterados": [
+    "inscrições abertas (início alcançado): prefeitura-de-santana-dos-montes-mg-mg-2026, prefeitura-paicandu-pr-2026, prefeitura-sambaiba-ma-2026"
+   ],
+   "removidos": [],
+   "confirmados_oficialmente_hoje": [],
+   "pendentes_de_verificacao": [
+    "151 registros sem edital oficial lido (138 fonte secundária, 13 previstos)"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/a96096baec738d42474d98ff3914e456 (versão 69, updated.at 2026-12-23T09:58:39Z)",
+   "github_atualizado": true,
+   "github_commit": "17ca174881ab6e07cad80882e9773e67ea27ab4b",
+   "falhas": [
+    "Correção: camara-cuiaba-mt-2026 tinha sido removido em 21/12 pela prova de 20/12, mas a Retificação nº 05/2026 reabriu as inscrições e remarcou a prova; registro restaurado hoje."
+   ],
+   "nota": "Rodízio PI, AP, MG, PE, AM, GO. Nenhum edital oficial lido hoje. Seis registros incluídos a partir de notícias da PCI (cinco novos e Cuiabá restaurado). Descartados: Custódia/PE (sem cargo de Contador; só Auxiliar de Contabilidade), Câmara de Dom Inocêncio/PI (prova em 13/12/2026), IPC Cariacica/ES (processo seletivo só por títulos). Demais achados (CRC-PE, CONFEF, Caratinga, Serranos, Coronel Xavier Chaves, Itamonte, São José do Alegre, Lajinha, Santa Luzia, Lagoa Santa, Pinhão, Italva, Tapes, São José dos Pinhais) já estavam na lista; sem novas prorrogações para os registros existentes.",
+   "ufs": [
+    "PI",
+    "AP",
+    "MG",
+    "PE",
+    "AM",
+    "GO"
    ],
    "bancas": [
     "Cebraspe",
