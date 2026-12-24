@@ -30,51 +30,8 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 9,
+ "proxima_posicao": 15,
  "execucoes": [
-  {
-   "data": "2026-10-26",
-   "tipo": "tarefa diária",
-   "inicio": "2026-10-26T09:55:33Z",
-   "fim": "2026-10-26T10:05:00Z",
-   "ufs_pesquisadas": [
-    "SP",
-    "BA",
-    "PA",
-    "SC",
-    "PI",
-    "AP"
-   ],
-   "bancas_consultadas_no_site": [
-    "cebraspe.org.br",
-    "conhecimento.fgv.br",
-    "concursosfcc.com.br",
-    "vunesp.com.br",
-    "fundatec.org.br",
-    "ibfc.org.br",
-    "institutoaocp.org.br",
-    "quadrix.org.br",
-    "institutoconsulplan.org.br",
-    "idecan.org.br"
-   ],
-   "buscas": 34,
-   "concursos_examinados": 28,
-   "registros_antes": 114,
-   "registros_depois": 128,
-   "novos": 14,
-   "alterados": 6,
-   "removidos": 0,
-   "confirmados_oficialmente_hoje": 2,
-   "pendentes_de_verificacao": 123,
-   "painel_atualizado": true,
-   "painel_arquivo": "/_blob/fa58817550e581603e17b34b6570fd9a",
-   "github_atualizado": false,
-   "falhas": [
-    "Push para o GitHub negado (403): o repositório chavesrs/radar-concursos não está entre os repositórios autorizados desta sessão (ferramenta add_repo indisponível); commit feito só localmente.",
-    "Páginas da FCC, Fundatec, Objetiva, Consulplan e Comperve recusaram WebFetch (robots/erro); confirmação oficial não foi possível nesses casos."
-   ],
-   "nota": "14 novos (13 municipais/conselho + TCE-AP previsto). TCE-AC e TCDF conferidos em editais da Cebraspe. Curitiba (nível superior) passou a 'Inscrições encerradas'. Processos seletivos simplificados (Navegantes, Dores do Rio Preto, FCC/SC, CREFs da 23ª-27ª) e CIDENNF (prova em 18/10) não incluídos."
-  },
   {
    "data": "2026-10-26",
    "tipo": "tarefa diária",
@@ -3545,6 +3502,100 @@
     "PE",
     "AM",
     "GO"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Fundatec",
+    "IBFC",
+    "Instituto AOCP",
+    "Quadrix",
+    "Idecan",
+    "Consulplan",
+    "IBGP",
+    "FUNDEP",
+    "Instituto Access",
+    "Consulpam",
+    "IDIB",
+    "Fafipa",
+    "Avança SP",
+    "IBAM",
+    "Legatus",
+    "Unoesc",
+    "Amauc",
+    "Instituto Dom",
+    "IASPE",
+    "IBED",
+    "Aprender SC"
+   ]
+  },
+  {
+   "data": "2026-12-24",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-24T09:55:44Z",
+   "fim": "2026-12-24T09:58:50Z",
+   "ufs_pesquisadas": [
+    "RN",
+    "RR",
+    "RJ",
+    "CE",
+    "MT",
+    "RS"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "quadrix.org.br",
+    "institutoconsulplan.org.br",
+    "idecan.org.br"
+   ],
+   "buscas": 30,
+   "concursos_examinados": 55,
+   "editais_lidos": [
+    "https://www.concursosfcc.com.br/concursos/seadm226/index.html",
+    "https://www.concursosfcc.com.br/concursos/seadm226/comunicado_suspensao.pdf",
+    "https://www.concursosfcc.com.br/concursos/seadm226/retificacao_-_concurso_1_assinado.pdf"
+   ],
+   "registros_antes": 168,
+   "registros_depois": 168,
+   "novos": [],
+   "alterados": [
+    "sead-ma-concurso-2-2026: concurso SUSPENSO pelo TCE-MA (comunicado SEAD/FCC de 14/12/2026); situação 'Inscrições encerradas' enquanto não recebe inscrições; verificado_em 2026-12-24 (leitura oficial)",
+    "prefeitura-vitoria-das-missoes-rs-2026: inscrições prorrogadas até 08/01/2027 (fonte secundária)",
+    "crf-mg-2026: inscrições reabertas de 23/12/2026 a 17/01/2027 (fonte secundária)",
+    "prefeitura-camara-nova-mamore-ro-2026: inscrições prorrogadas até 21/01/2027 (fonte secundária)",
+    "inscrições encerradas (fim alcançado): ifg-go-tae-2026, prefeitura-sao-miguel-dos-milagres-al-2026, prefeitura-rio-grande-da-serra-sp-2026"
+   ],
+   "removidos": [],
+   "confirmados_oficialmente_hoje": [
+    "sead-ma-concurso-2-2026 (suspensão confirmada na página e no comunicado da FCC)"
+   ],
+   "pendentes_de_verificacao": [
+    "151 registros sem edital oficial lido"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/8674f12f2dc9460bd7c6fbd6d931dad7 (versão 70, updated.at 2026-12-24T09:58:29Z)",
+   "github_atualizado": true,
+   "github_commit": "c865879ff42da278fd25bba9cc440c4a2ab7efff",
+   "falhas": [],
+   "nota": "Rodízio RN, RR, RJ, CE, MT, RS. Nenhum concurso novo. Achados já na lista ou descartados: Francinópolis/PI e Pedro II/PI (notícias da PCI com 404, sem Contador nas buscas), Tio Hugo/RS (Contador não confirmado), Comodoro/MT (prova em 22/11/2026), Câmara de Nilópolis/RJ (datas inconsistentes), Senac-MA (processo seletivo). Sem prorrogações para Maxaranguape, Itupeva, Pinhão, Italva, Senhora de Oliveira, Vargem, CRO-PR e Ouro Verde.",
+   "ufs": [
+    "RN",
+    "RR",
+    "RJ",
+    "CE",
+    "MT",
+    "RS"
    ],
    "bancas": [
     "Cebraspe",
