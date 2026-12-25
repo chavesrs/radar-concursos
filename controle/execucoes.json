@@ -30,52 +30,8 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 15,
+ "proxima_posicao": 21,
  "execucoes": [
-  {
-   "data": "2026-10-26",
-   "tipo": "tarefa diária",
-   "inicio": "2026-10-26T18:32:06Z",
-   "fim": "2026-10-26T18:37:00Z",
-   "ufs_pesquisadas": [
-    "MG",
-    "PE",
-    "AM",
-    "GO",
-    "RN",
-    "RR"
-   ],
-   "bancas_consultadas_no_site": [
-    "cebraspe.org.br",
-    "conhecimento.fgv.br",
-    "concursosfcc.com.br",
-    "vunesp.com.br",
-    "fundatec.org.br",
-    "ibfc.org.br",
-    "institutoaocp.org.br",
-    "quadrix.org.br",
-    "institutoconsulplan.org.br",
-    "idecan.org.br"
-   ],
-   "buscas": 37,
-   "concursos_examinados": 78,
-   "registros_antes": 134,
-   "registros_depois": 136,
-   "novos": 2,
-   "alterados": 2,
-   "removidos": 0,
-   "confirmados_oficialmente_hoje": 0,
-   "pendentes_de_verificacao": 125,
-   "painel_atualizado": true,
-   "painel_arquivo": "/_blob/7671577782f2c5ee2a4b1b430a75f5b7",
-   "github_atualizado": true,
-   "github_commit": "b27b5a14913d6b3b2826de8b33a7d4afb654a05d",
-   "falhas": [
-    "Divergência de sincronização no início: concursos.json do GitHub (128 registros) diferente do painel (134 registros, execução das ~14h que não chegou ao GitHub); usado o do painel como base.",
-    "WebFetch indisponível nesta sessão (DNS/rede bloqueada para sites de bancas e agregadores); nenhum edital aberto, nenhuma confirmação oficial possível. Bancas 'consultadas no site' só por busca restrita ao domínio."
-   ],
-   "nota": "Primeira execução da tarefa vinculada à sessão (disparo manual de teste). Novos: TRT 8 (Analista – Contabilidade, FCC, inscrições até 05/11) e Câmara de Matos Costa/SC (Contador, Instituto DOM, até 26/11). Alterados: Câmara de Paraíso das Águas/MS (banca, vaga, salário, prova 22/11) e TCE-AC (observação sobre reabertura). TRT 4 (FCC) com informações conflitantes; não incluído. A execução das ~14h (não registrada) pode ter coberto as mesmas UFs. GitHub e painel com o mesmo arquivo (sha256 357f1c25…)."
-  },
   {
    "data": "2026-10-27",
    "tipo": "tarefa diária",
@@ -3596,6 +3552,97 @@
     "CE",
     "MT",
     "RS"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Fundatec",
+    "IBFC",
+    "Instituto AOCP",
+    "Quadrix",
+    "Idecan",
+    "Consulplan",
+    "IBGP",
+    "FUNDEP",
+    "Instituto Access",
+    "Consulpam",
+    "IDIB",
+    "Fafipa",
+    "Avança SP",
+    "IBAM",
+    "Legatus",
+    "Unoesc",
+    "Amauc",
+    "Instituto Dom",
+    "IASPE",
+    "IBED",
+    "Aprender SC"
+   ]
+  },
+  {
+   "data": "2026-12-25",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-25T09:55:37Z",
+   "fim": "2026-12-25T09:58:36Z",
+   "ufs_pesquisadas": [
+    "RS",
+    "PB",
+    "AC",
+    "PR",
+    "MA",
+    "MS"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "quadrix.org.br",
+    "institutoconsulplan.org.br",
+    "idecan.org.br"
+   ],
+   "buscas": 32,
+   "concursos_examinados": 55,
+   "editais_lidos": [
+    "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf",
+    "https://cdnsite.institutoconsulplan.org.br/concursos/1350/a02622b6e69f4c6295809e961614cdf6.pdf"
+   ],
+   "registros_antes": 168,
+   "registros_depois": 170,
+   "novos": [
+    "prefeitura-itaitinga-ce-2026: Contador e Auditor de Controle Interno (IDIB), inscrições até 25/01/2027, fonte secundária",
+    "camara-pendencias-rn-2026: Contador e Controlador do Sistema de Controle Interno (FUNVAPI), inscrições 28/12/2026–31/01/2027, fonte secundária"
+   ],
+   "alterados": [
+    "prefeitura-adolfo-sp-2026: prova objetiva 17/01/2027 (fonte secundária), evitando remoção por falta de data de prova",
+    "saae-aguas-de-lindoia-sp-2026: prova em 17 ou 24/01/2027 (fonte secundária), evitando remoção por falta de data de prova"
+   ],
+   "removidos": [],
+   "confirmados_oficialmente_hoje": [],
+   "pendentes_de_verificacao": [
+    "153 registros sem edital oficial lido"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/3fcd91fdd2350f5dd28e2b8d0332ecdb (versão 71, updated.at 2026-12-25T09:58:15Z)",
+   "github_atualizado": true,
+   "github_commit": "3ff7778ba75268b4fdc59b84afb6983d2a2ea940",
+   "falhas": [],
+   "nota": "Rodízio RS, PB, AC, PR, MA, MS. Editais oficiais lidos e não incluídos: Receita Federal 1/2026 (FGV; Auditor-Fiscal cobra Contabilidade Geral e Avançada, Auditoria NBC TA e Finanças Públicas, sem Contabilidade Pública, AFO ou Auditoria Governamental) e Prefeitura de Gramado/RS 01/2026 (Consulplan; sem cargo contábil). Sem prorrogações para Lajinha, São Pedro da União, Hospital Dr. Gil Alves. O segundo edital estadual do MA (AGED, DETRAN, IPREV, SEMA, FASE) também está suspenso pelo comunicado SEAD/FCC de 14/12.",
+   "ufs": [
+    "RS",
+    "PB",
+    "AC",
+    "PR",
+    "MA",
+    "MS"
    ],
    "bancas": [
     "Cebraspe",
