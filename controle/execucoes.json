@@ -30,55 +30,8 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 0,
+ "proxima_posicao": 6,
  "execucoes": [
-  {
-   "data": "2026-10-28",
-   "tipo": "tarefa diária",
-   "inicio": "2026-10-28T09:57:02Z",
-   "fim": "2026-10-28T10:00:45Z",
-   "ufs_pesquisadas": [
-    "PR",
-    "MA",
-    "MS",
-    "ES",
-    "AL",
-    "RO"
-   ],
-   "bancas_consultadas_no_site": [
-    "cebraspe.org.br",
-    "conhecimento.fgv.br",
-    "concursosfcc.com.br",
-    "vunesp.com.br",
-    "fundatec.org.br",
-    "ibfc.org.br",
-    "institutoaocp.org.br",
-    "quadrix.org.br",
-    "institutoconsulplan.org.br",
-    "idecan.org.br"
-   ],
-   "buscas": 30,
-   "concursos_examinados": 80,
-   "editais_lidos": 2,
-   "registros_antes": 136,
-   "registros_depois": 138,
-   "novos": 2,
-   "alterados": 13,
-   "removidos": 0,
-   "confirmados_oficialmente_hoje": 1,
-   "pendentes_de_verificacao": 123,
-   "fontes_inacessiveis": [
-    "www.vunesp.com.br: bloqueio do site (Akamai 403)",
-    "www2.fundatec.org.br e www.fundatec.org.br: bloqueio do site (desafio AWS WAF, 202 sem conteúdo)",
-    "WebFetch: limitação da ferramenta (DNS); leitura feita com curl + pdftotext"
-   ],
-   "painel_atualizado": true,
-   "painel_arquivo": "/_blob/3fd498da26edcfc86944ef749e62fc41",
-   "github_atualizado": true,
-   "github_commit": "43bcb0c626c8028278ae4817ac6215d02a7e8b2f",
-   "falhas": [],
-   "nota": "Novo confirmado no edital: TRT 4 (Analista – Contabilidade, FCC; inscrições 26/10 a 25/11; prova 31/01/2027). Novo por fonte secundária: Prefeitura de São Joaquim da Barra/SP (Contador CR, INDEPAC; inscrições encerradas em 20/10; prova 01/11). Atualizados por fonte secundária: UFBA (banca, 2 vagas, prova 20/12), Louveira (banca, 1 vaga, R$ 8.738, prova 17/01/2027), Montenegro (banca, edital C/97/2026, prova 12/12). 10 registros passaram a 'Inscrições encerradas' (fim em 27/10). GitHub e painel com o mesmo arquivo (sha256 9df5d00d…)."
-  },
   {
    "data": "2026-10-29",
    "tipo": "tarefa diária",
@@ -3677,6 +3630,101 @@
     "DF",
     "SE",
     "TO"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Fundatec",
+    "IBFC",
+    "Instituto AOCP",
+    "Quadrix",
+    "Idecan",
+    "Consulplan",
+    "IBGP",
+    "FUNDEP",
+    "Instituto Access",
+    "Consulpam",
+    "IDIB",
+    "Fafipa",
+    "Avança SP",
+    "IBAM",
+    "Legatus",
+    "Unoesc",
+    "Amauc",
+    "Instituto Dom",
+    "IASPE",
+    "IBED",
+    "Aprender SC"
+   ]
+  },
+  {
+   "data": "2026-12-27",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-27T09:55:27Z",
+   "fim": "2026-12-27T10:00:00Z",
+   "ufs_pesquisadas": [
+    "SP",
+    "BA",
+    "PA",
+    "SC",
+    "PI",
+    "AP"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "quadrix.org.br",
+    "institutoconsulplan.org.br",
+    "idecan.org.br"
+   ],
+   "buscas": 31,
+   "concursos_examinados": 58,
+   "editais_lidos": [
+    "https://www.concursosfcc.com.br/concursos/dpeam124/index.html",
+    "https://www.concursosfcc.com.br/concursos/dpeam124/edital_de_abertura_dpeam_servidores_revisado_30_10_2026__2_.pdf",
+    "https://www.concursosfcc.com.br/concursos/dpeam124/edital_02_2026_retificacao_assinado.pdf"
+   ],
+   "registros_antes": 170,
+   "registros_depois": 171,
+   "novos": [
+    "dpe-am-analista-ciencia-contabil-2026: Analista em Gestão Especializado de Defensoria – Ciência Contábil (FCC), cadastro de reserva, R$ 6.430,59, inscrições até 04/01/2027, prova 07/03/2027; confirmado no edital oficial"
+   ],
+   "alterados": [
+    "concurso-unificado-municipios-pi-previsto: SimPIAUÍ 2027 com editais municipais divulgados; situação 'Inscrições em breve', inscrições de 06/01 a 30/01/2027, provas em 18 e 25/04/2027 (fonte secundária, PCI)",
+    "prefeitura-de-sao-pedro-da-uniao-mg-mg-2026: prova em 17/01/2027 (fonte secundária)",
+    "camara-maxaranguape-rn-2026: inscrições encerradas em 26/12, mantido até a prova de 31/01/2027"
+   ],
+   "removidos": [],
+   "confirmados_oficialmente_hoje": [
+    "dpe-am-analista-ciencia-contabil-2026"
+   ],
+   "pendentes_de_verificacao": [
+    "153 registros sem edital oficial lido"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)",
+    "s3.ufpi.br: bloqueio de rede (CONNECT 403), não houve nova tentativa"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/655177b07e85c6fd1b0709c5d96c237b (versão 73, updated.at 2026-12-27T09:58:59Z)",
+   "github_atualizado": true,
+   "github_commit": "1140213262482d49e0710e6b3a5dd8099eb09de6",
+   "falhas": [],
+   "nota": "Rodízio SP, BA, PA, SC, PI, AP. Edital oficial lido: DPE-AM (FCC), Ciência Contábil, conteúdo com CASP/MCASP, AFO e Contabilidade Geral. Não incluídos: Câmara de Portel/PA (prova já realizada), Câmara de Seabra/BA (prova em 10/2026), Câmara de Itariri/SP (edital de 2025), IFCE (encerrado), Câmara de Petrolina/PE (sem cargo contábil confirmado) e Divinolândia/SP (processo seletivo temporário). Nenhuma prorrogação encontrada para Pinhão, Senhora de Oliveira, Lajinha, Vargem/SC, Ouro Verde/SP, São Pedro da União, Gil Alves, CRO-PR ou Tapes. Itupeva continua suspensa.",
+   "ufs": [
+    "SP",
+    "BA",
+    "PA",
+    "SC",
+    "PI",
+    "AP"
    ],
    "bancas": [
     "Cebraspe",
