@@ -30,56 +30,8 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 6,
+ "proxima_posicao": 12,
  "execucoes": [
-  {
-   "data": "2026-10-29",
-   "tipo": "tarefa diária",
-   "inicio": "2026-10-29T09:56:34Z",
-   "fim": "2026-10-29T09:59:30Z",
-   "ufs_pesquisadas": [
-    "DF",
-    "SE",
-    "TO",
-    "SP",
-    "BA",
-    "PA"
-   ],
-   "bancas_consultadas_no_site": [
-    "cebraspe.org.br",
-    "conhecimento.fgv.br",
-    "concursosfcc.com.br",
-    "vunesp.com.br",
-    "fundatec.org.br",
-    "ibfc.org.br",
-    "institutoaocp.org.br",
-    "quadrix.org.br",
-    "institutoconsulplan.org.br",
-    "idecan.org.br"
-   ],
-   "buscas": 30,
-   "concursos_examinados": 75,
-   "editais_lidos": 0,
-   "registros_antes": 138,
-   "registros_depois": 139,
-   "novos": 1,
-   "alterados": 9,
-   "removidos": 0,
-   "confirmados_oficialmente_hoje": 0,
-   "pendentes_de_verificacao": 124,
-   "fontes_inacessiveis": [
-    "www.vunesp.com.br: bloqueio do site (Akamai 403)",
-    "WebFetch: limitação da ferramenta (DNS); leitura com curl + pdftotext disponível"
-   ],
-   "painel_atualizado": true,
-   "painel_arquivo": "/_blob/d807c73e3a0cd97dd2b9550ec49251fa",
-   "github_atualizado": true,
-   "github_commit": "622ca740ab03fadce9795ef8ef5e367fc164d171",
-   "falhas": [
-    "Nenhum edital oficial novo localizado nas bancas acessíveis hoje; nenhuma confirmação oficial realizada."
-   ],
-   "nota": "Novo por fonte secundária: Câmara de Cuiabá/MT (Contador; Controlador Interno; Selecon; inscrições 29/10 a 30/11; prova 13/12). Atualizados por fonte secundária: Câmara de Rio Azul/PR (prova 22/11, mantém o registro), Câmara de Divisa Nova/MG, Birigui/SP, Lucélia/SP (prova 08/11), Câmara de Jarinu/SP (inclui Analista de Finanças e Orçamento; prova 22/11). 4 registros com situação ajustada às datas. Realeza/PR sem edital confirmado, não incluído. GitHub e painel com o mesmo arquivo (sha256 87b48fd9…)."
-  },
   {
    "data": "2026-10-30",
    "tipo": "tarefa diária",
@@ -3718,6 +3670,98 @@
    "github_commit": "1140213262482d49e0710e6b3a5dd8099eb09de6",
    "falhas": [],
    "nota": "Rodízio SP, BA, PA, SC, PI, AP. Edital oficial lido: DPE-AM (FCC), Ciência Contábil, conteúdo com CASP/MCASP, AFO e Contabilidade Geral. Não incluídos: Câmara de Portel/PA (prova já realizada), Câmara de Seabra/BA (prova em 10/2026), Câmara de Itariri/SP (edital de 2025), IFCE (encerrado), Câmara de Petrolina/PE (sem cargo contábil confirmado) e Divinolândia/SP (processo seletivo temporário). Nenhuma prorrogação encontrada para Pinhão, Senhora de Oliveira, Lajinha, Vargem/SC, Ouro Verde/SP, São Pedro da União, Gil Alves, CRO-PR ou Tapes. Itupeva continua suspensa.",
+   "ufs": [
+    "SP",
+    "BA",
+    "PA",
+    "SC",
+    "PI",
+    "AP"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Fundatec",
+    "IBFC",
+    "Instituto AOCP",
+    "Quadrix",
+    "Idecan",
+    "Consulplan",
+    "IBGP",
+    "FUNDEP",
+    "Instituto Access",
+    "Consulpam",
+    "IDIB",
+    "Fafipa",
+    "Avança SP",
+    "IBAM",
+    "Legatus",
+    "Unoesc",
+    "Amauc",
+    "Instituto Dom",
+    "IASPE",
+    "IBED",
+    "Aprender SC"
+   ]
+  },
+  {
+   "data": "2026-12-28",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-28T09:55:24Z",
+   "fim": "2026-12-28T10:00:00Z",
+   "ufs_pesquisadas": [
+    "MG",
+    "PE",
+    "AM",
+    "GO",
+    "RN",
+    "RR"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "quadrix.org.br",
+    "institutoconsulplan.org.br",
+    "idecan.org.br"
+   ],
+   "buscas": 31,
+   "concursos_examinados": 47,
+   "editais_lidos": [
+    "https://www.concursosfcc.com.br/concursos/fazsp126/index.html",
+    "https://www.concursosfcc.com.br/concursos/fazsp126/edital_n0_07_convocacao_e_retificacao.pdf",
+    "https://www.concursosfcc.com.br/concursos/fazsp126/edital_n0_08_convocacao_de_entrega_de_titulos.pdf"
+   ],
+   "registros_antes": 171,
+   "registros_depois": 170,
+   "novos": [],
+   "alterados": [
+    "camara-jacutinga-mg-2026: inscrições abertas (início atingido)",
+    "camara-cuiaba-mt-2026: inscrições abertas (início atingido)",
+    "camara-pendencias-rn-2026: inscrições abertas (início atingido)"
+   ],
+   "removidos": [
+    "camara-municipal-de-nova-ponte-mg-mg-2026: prova realizada em 27/12/2026"
+   ],
+   "confirmados_oficialmente_hoje": [],
+   "pendentes_de_verificacao": [
+    "152 registros sem edital oficial lido"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/9f2813799411095809052d091cbfce27 (versão 74, updated.at 2026-12-28T09:58:00Z)",
+   "github_atualizado": true,
+   "github_commit": "aefbe5110ee2c045cc451a707b1f4eeff4558147",
+   "falhas": [],
+   "nota": "Rodízio MG, PE, AM, GO, RN, RR. Sem concursos novos qualificados. Não incluídos: SEFAZ-SP APOFP Contabilidade Pública (FCC; prova já aplicada em 20/12/2026, lido no site da banca), TJ-PR Contador (prova em 18/10/2026), Nísia Floresta/RN (prova em 06/12/2026), Câmara de São Francisco de Paula/RS (processo seletivo temporário), Câmara de Jataí/GO e Corumbaíba/GO (sem cargo contábil confirmado), Câmara de Manaus e CGE-AM (sem edital). Itapema/SC já listado. Nenhuma prorrogação encontrada para Pinhão (28/12), CRO-PR (29/12), Italva (29/12), Tapes (31/12), Vera Cruz/SP (03/01) e Caratinga (05/01).",
    "ufs": [
     "SP",
     "BA",
