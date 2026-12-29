@@ -30,57 +30,8 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 12,
+ "proxima_posicao": 18,
  "execucoes": [
-  {
-   "data": "2026-10-30",
-   "tipo": "tarefa diária",
-   "inicio": "2026-10-30T09:56:01Z",
-   "fim": "2026-10-30T09:59:05Z",
-   "ufs_pesquisadas": [
-    "SC",
-    "PI",
-    "AP",
-    "MG",
-    "PE",
-    "AM"
-   ],
-   "bancas_consultadas_no_site": [
-    "cebraspe.org.br",
-    "conhecimento.fgv.br",
-    "concursosfcc.com.br",
-    "vunesp.com.br",
-    "fundatec.org.br",
-    "ibfc.org.br",
-    "institutoaocp.org.br",
-    "quadrix.org.br",
-    "institutoconsulplan.org.br",
-    "idecan.org.br"
-   ],
-   "buscas": 33,
-   "concursos_examinados": 80,
-   "editais_lidos": 0,
-   "registros_antes": 139,
-   "registros_depois": 140,
-   "novos": 1,
-   "alterados": 11,
-   "removidos": 0,
-   "confirmados_oficialmente_hoje": 0,
-   "pendentes_de_verificacao": 125,
-   "fontes_inacessiveis": [
-    "www.vunesp.com.br: bloqueio do site (Akamai 403)",
-    "www.fundatec.org.br: bloqueio do site (desafio AWS WAF)",
-    "WebFetch: limitação da ferramenta (DNS); leitura com curl + pdftotext disponível"
-   ],
-   "painel_atualizado": true,
-   "painel_arquivo": "/_blob/b47f089eb76e4579eb6055c73f53d137",
-   "github_atualizado": true,
-   "github_commit": "aaa009facf0e08b0b91a48fe47fe3489d07f6491",
-   "falhas": [
-    "Nenhum edital oficial novo localizado nas bancas acessíveis hoje; nenhuma confirmação oficial realizada."
-   ],
-   "nota": "Novo por fonte secundária: PREVIJUÍ/RS (Contador CR, Fundatec, inscrições até 19/11). Clementina, Descanso e Bela Vista do Piauí seriam excluídos por falta de data de prova; a busca encontrou as provas (22/11, 21/11 e 06/12) e eles foram mantidos com dados atualizados (Descanso: cargo é Controlador Interno). 8 registros com situação ajustada às datas. CGM Fortaleza (2024), Campo Grande do Piauí e Câmara de Laranjal (Contador não confirmado) não incluídos. GitHub e painel com o mesmo arquivo (sha256 0d38141e…)."
-  },
   {
    "data": "2026-10-31",
    "tipo": "tarefa diária",
@@ -3762,6 +3713,96 @@
    "github_commit": "aefbe5110ee2c045cc451a707b1f4eeff4558147",
    "falhas": [],
    "nota": "Rodízio MG, PE, AM, GO, RN, RR. Sem concursos novos qualificados. Não incluídos: SEFAZ-SP APOFP Contabilidade Pública (FCC; prova já aplicada em 20/12/2026, lido no site da banca), TJ-PR Contador (prova em 18/10/2026), Nísia Floresta/RN (prova em 06/12/2026), Câmara de São Francisco de Paula/RS (processo seletivo temporário), Câmara de Jataí/GO e Corumbaíba/GO (sem cargo contábil confirmado), Câmara de Manaus e CGE-AM (sem edital). Itapema/SC já listado. Nenhuma prorrogação encontrada para Pinhão (28/12), CRO-PR (29/12), Italva (29/12), Tapes (31/12), Vera Cruz/SP (03/01) e Caratinga (05/01).",
+   "ufs": [
+    "SP",
+    "BA",
+    "PA",
+    "SC",
+    "PI",
+    "AP"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Fundatec",
+    "IBFC",
+    "Instituto AOCP",
+    "Quadrix",
+    "Idecan",
+    "Consulplan",
+    "IBGP",
+    "FUNDEP",
+    "Instituto Access",
+    "Consulpam",
+    "IDIB",
+    "Fafipa",
+    "Avança SP",
+    "IBAM",
+    "Legatus",
+    "Unoesc",
+    "Amauc",
+    "Instituto Dom",
+    "IASPE",
+    "IBED",
+    "Aprender SC"
+   ]
+  },
+  {
+   "data": "2026-12-29",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-29T09:55:33Z",
+   "fim": "2026-12-29T10:00:00Z",
+   "ufs_pesquisadas": [
+    "RJ",
+    "CE",
+    "MT",
+    "RS",
+    "PB",
+    "AC"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "quadrix.org.br",
+    "institutoconsulplan.org.br",
+    "idecan.org.br"
+   ],
+   "buscas": 30,
+   "concursos_examinados": 52,
+   "editais_lidos": [
+    "https://conhecimento.fgv.br/sites/default/files/concursos/edital-auditor_bcn-2026.pdf"
+   ],
+   "registros_antes": 170,
+   "registros_depois": 173,
+   "novos": [
+    "sanemar-marica-rj-2027: Contador; Analista de Controle Interno (2 vagas cada), inscrições 26/01–01/03/2027, prova 18/04/2027 (fonte secundária, PCI)",
+    "prefeitura-sao-nicolau-rs-2027: Contador; Controlador Interno (1 vaga cada, Instituto Objetiva), inscrições 06/01–04/02/2027, prova 07/03/2027 (fonte secundária, PCI)",
+    "seduc-am-contador-2026: Contador (Edital 01/2026, Cesgranrio), inscrições 29/12/2026–25/01/2027, prova 21/03/2027 (fonte secundária, PCI)"
+   ],
+   "alterados": [
+    "Inscrições encerradas em 28/12 e mantidos até a prova: São Pedro da União (17/01), Hospital Dr. Gil Alves (31/01), Câmara de Pinhão (17/01), Vargem/SC (31/01), Câmara de Senhora de Oliveira (31/01), Ouro Verde/SP (17/01)"
+   ],
+   "removidos": [],
+   "confirmados_oficialmente_hoje": [],
+   "pendentes_de_verificacao": [
+    "155 registros sem edital oficial lido"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/42aa8433bd2f234d91abb4a71afba33c (versão 75, updated.at 2026-12-29T09:58:31Z)",
+   "github_atualizado": true,
+   "github_commit": "a2eac83222e4145a613922df372206e6e9a46c0e",
+   "falhas": [],
+   "nota": "Rodízio RJ, CE, MT, RS, PB, AC. Três novos por fonte secundária (PCI): SANEMAR/RJ, São Nicolau/RS e SEDUC-AM. Edital oficial lido e não incluído: Banco Central, Auditor 01/2026 (FGV; perfis de supervisão bancária, política econômica, dados e cibernética; cobra Contabilidade de Instituições Financeiras, sem Contabilidade Pública, AFO ou Auditoria Governamental). Não incluídos: Câmara de Pequi/MG (processo seletivo simplificado, contrato temporário), Câmara de Rio Branco/AC e CREMERJ (provas já realizadas), TCE-RJ, TCM-RJ, TCE-PB e Câmara de Manaus (sem edital). Já listados: SES-DF, Hulha Negra, Sede Nova, Coxilha, IFFluminense, São José dos Pinhais, CRC-PE, COFEN, CONFEF, Extrema, Unaí, Ponte Branca, Tapes (retificação de 15/12 sem mudança de datas). Sem prorrogação encontrada para CRO-PR, Italva e Lajinha (29/12).",
    "ufs": [
     "SP",
     "BA",
