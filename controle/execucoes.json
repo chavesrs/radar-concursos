@@ -30,55 +30,8 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 18,
+ "proxima_posicao": 24,
  "execucoes": [
-  {
-   "data": "2026-10-31",
-   "tipo": "tarefa diária",
-   "inicio": "2026-10-31T09:56:22Z",
-   "fim": "2026-10-31T10:02:20Z",
-   "ufs_pesquisadas": [
-    "GO",
-    "RN",
-    "RR",
-    "RJ",
-    "CE",
-    "MT"
-   ],
-   "bancas_consultadas_no_site": [
-    "cebraspe.org.br",
-    "conhecimento.fgv.br",
-    "concursosfcc.com.br",
-    "vunesp.com.br",
-    "fundatec.org.br",
-    "ibfc.org.br",
-    "institutoaocp.org.br",
-    "quadrix.org.br",
-    "institutoconsulplan.org.br",
-    "idecan.org.br"
-   ],
-   "buscas": 38,
-   "concursos_examinados": 85,
-   "editais_lidos": 2,
-   "registros_antes": 140,
-   "registros_depois": 141,
-   "novos": 2,
-   "alterados": 16,
-   "removidos": 1,
-   "confirmados_oficialmente_hoje": 1,
-   "pendentes_de_verificacao": 126,
-   "fontes_inacessiveis": [
-    "www.vunesp.com.br: bloqueio do site (Akamai 403)",
-    "www.fundatec.org.br: bloqueio do site (desafio AWS WAF)",
-    "WebFetch: limitação da ferramenta (DNS); leitura com curl + pdftotext"
-   ],
-   "painel_atualizado": true,
-   "painel_arquivo": "/_blob/f04d2492648d72e2b4866543a8cc1ea5",
-   "github_atualizado": true,
-   "github_commit": "da36661b6013d416960e2832e17cfbc1c95ab96c",
-   "falhas": [],
-   "nota": "Sefaz SP reconferida na página da FCC e no Edital nº 03/2026 de retificação (DOE 29/10: regras de atendimento especial e PcD; datas mantidas). Novos por fonte secundária: Prefeitura de Realeza/PR (Controlador Interno, FAFIPA, inscrições 03/11 a 03/12) e Prefeitura de Queimados/RJ (Contador, prova 20/11, datas divergentes). Sete registros que seriam excluídos foram mantidos com a data de prova encontrada (Siqueira Campos 29/11, Benedito Novo 15/11, Jucurutu, Acari, Cerro Corá, Santana do Seridó e São João do Sabugi em 06/12). Removido: Câmara de Acari/RN (inscrições encerradas em 27/10, sem data de prova localizada). Ibiúna: prova 29/11. 6 registros passaram a 'Inscrições encerradas'. GitHub e painel com o mesmo arquivo (sha256 2003a4de…); painel publicado pelas novas ferramentas de artifacts (upload_asset e db_write)."
-  },
   {
    "data": "2026-11-01",
    "tipo": "tarefa diária",
@@ -3803,6 +3756,102 @@
    "github_commit": "a2eac83222e4145a613922df372206e6e9a46c0e",
    "falhas": [],
    "nota": "Rodízio RJ, CE, MT, RS, PB, AC. Três novos por fonte secundária (PCI): SANEMAR/RJ, São Nicolau/RS e SEDUC-AM. Edital oficial lido e não incluído: Banco Central, Auditor 01/2026 (FGV; perfis de supervisão bancária, política econômica, dados e cibernética; cobra Contabilidade de Instituições Financeiras, sem Contabilidade Pública, AFO ou Auditoria Governamental). Não incluídos: Câmara de Pequi/MG (processo seletivo simplificado, contrato temporário), Câmara de Rio Branco/AC e CREMERJ (provas já realizadas), TCE-RJ, TCM-RJ, TCE-PB e Câmara de Manaus (sem edital). Já listados: SES-DF, Hulha Negra, Sede Nova, Coxilha, IFFluminense, São José dos Pinhais, CRC-PE, COFEN, CONFEF, Extrema, Unaí, Ponte Branca, Tapes (retificação de 15/12 sem mudança de datas). Sem prorrogação encontrada para CRO-PR, Italva e Lajinha (29/12).",
+   "ufs": [
+    "SP",
+    "BA",
+    "PA",
+    "SC",
+    "PI",
+    "AP"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Fundatec",
+    "IBFC",
+    "Instituto AOCP",
+    "Quadrix",
+    "Idecan",
+    "Consulplan",
+    "IBGP",
+    "FUNDEP",
+    "Instituto Access",
+    "Consulpam",
+    "IDIB",
+    "Fafipa",
+    "Avança SP",
+    "IBAM",
+    "Legatus",
+    "Unoesc",
+    "Amauc",
+    "Instituto Dom",
+    "IASPE",
+    "IBED",
+    "Aprender SC"
+   ]
+  },
+  {
+   "data": "2026-12-30",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-30T09:55:36Z",
+   "fim": "2026-12-30T10:00:00Z",
+   "ufs_pesquisadas": [
+    "PR",
+    "MA",
+    "MS",
+    "ES",
+    "AL",
+    "RO"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "quadrix.org.br",
+    "institutoconsulplan.org.br",
+    "idecan.org.br"
+   ],
+   "buscas": 30,
+   "concursos_examinados": 55,
+   "editais_lidos": [
+    "https://conhecimento.fgv.br/concursos/cropr",
+    "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-prorrogacao-das-inscricoes-cro-pr.pdf",
+    "https://conhecimento.fgv.br/sites/default/files/concursos/edital-retificado-cro-pr-2-retificacao.pdf",
+    "https://www.concursosfcc.com.br/concursos/alems125/index.html",
+    "https://www.concursosfcc.com.br/concursos/mprev126/index.html",
+    "https://www.concursosfcc.com.br/concursos/cmprp126/index.html"
+   ],
+   "registros_antes": 173,
+   "registros_depois": 174,
+   "novos": [
+    "prefeitura-cafelandia-pr-2027: Contador; Técnico em Contabilidade (UNIOESTE), inscrições 07/01–04/02/2027, prova 21/02/2027 (fonte secundária, PCI)"
+   ],
+   "alterados": [
+    "cro-pr-contador-2026: inscrições prorrogadas até 14/01/2027 (comunicado oficial FGV/CRO-PR de 29/12, lido hoje; verificado_em atualizado)",
+    "camara-municipal-de-lajinha-mg-mg-2026 e prefeitura-italva-rj-2026: inscrições encerradas em 29/12, mantidos até as provas (17/01 e 14/02/2027)"
+   ],
+   "removidos": [],
+   "confirmados_oficialmente_hoje": [
+    "cro-pr-contador-2026"
+   ],
+   "pendentes_de_verificacao": [
+    "156 registros sem edital oficial lido"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/832e13133580c0d3485dd417477df676 (versão 76, updated.at 2026-12-30T09:58:14Z)",
+   "github_atualizado": true,
+   "github_commit": "dfb48ee2270f7513d5875de36e9280c60cff4dd6",
+   "falhas": [],
+   "nota": "Rodízio PR, MA, MS, ES, AL, RO. CRO-PR: prorrogação confirmada na página e no comunicado da FGV. Novo: Cafelândia/PR (fonte secundária). Páginas da FCC lidas e não incluídas: ALEMS (concurso homologado), ManausPrev (provas já aplicadas) e Câmara de Presidente Prudente (resultado definitivo publicado). Também não incluídos: Câmara de Aral Moreira/MS (prova em 13/12/2026), Câmara de Jateí/MS (prova em 08/2026), Itaguajé/PR (sem cargo contábil citado), Sefaz-AL (prova objetiva em 20/12/2026). Sem prorrogação para Tapes (31/12), Jandira, Serranos, Pirangi, Novo São Joaquim (04/01) e Tijucas (05/01).",
    "ufs": [
     "SP",
     "BA",
