@@ -30,49 +30,8 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 24,
+ "proxima_posicao": 3,
  "execucoes": [
-  {
-   "data": "2026-11-01",
-   "tipo": "tarefa diária",
-   "inicio": "2026-11-01T09:56:00Z",
-   "fim": "2026-11-01T10:22:00Z",
-   "ufs_pesquisadas": [
-    "RS",
-    "PB",
-    "AC",
-    "PR",
-    "MA",
-    "MS"
-   ],
-   "bancas_consultadas_no_site": [
-    "cebraspe.org.br",
-    "conhecimento.fgv.br",
-    "concursosfcc.com.br",
-    "vunesp.com.br"
-   ],
-   "buscas": 37,
-   "concursos_examinados": 60,
-   "editais_lidos": 0,
-   "registros_antes": 141,
-   "registros_depois": 143,
-   "novos": 2,
-   "alterados": 3,
-   "removidos": 0,
-   "confirmados_oficialmente_hoje": 0,
-   "pendentes_de_verificacao": 128,
-   "fontes_inacessiveis": [
-    "www.vunesp.com.br: bloqueio do site (Akamai 403)",
-    "quadrix.org.br: bloqueio do site (403); CRECI-ES ficou como fonte secundária",
-    "WebFetch: limitação da ferramenta (DNS); leitura com curl + pdftotext"
-   ],
-   "painel_atualizado": true,
-   "painel_arquivo": "/_blob/69df2d24f742c40b0561109e34c70d2d",
-   "github_atualizado": true,
-   "github_commit": "7cc4d9395255f03da28a604c9a7d80db9a7c5804",
-   "falhas": [],
-   "nota": "Novos por fonte secundária: CRECI-ES (PAS-Especialista Serviços Contábeis, Quadrix, inscrições até 10/11, prova 17/01/2027) e Câmara de Coronel Xavier Chaves/MG (Contador, IDEPI, inscrições 06/01 a 04/02/2027). Três registros que seriam excluídos foram mantidos com a data de prova encontrada (Câmara de Capinzal 22/11, CISAMAVI 15/11, Itarema 06/12). Suzano/SP não incluído (vaga de Contador não confirmada). CGU sem prorrogação (fim 04/11)."
-  },
   {
    "data": "2026-11-02",
    "tipo": "tarefa diária",
@@ -3852,6 +3811,93 @@
    "github_commit": "dfb48ee2270f7513d5875de36e9280c60cff4dd6",
    "falhas": [],
    "nota": "Rodízio PR, MA, MS, ES, AL, RO. CRO-PR: prorrogação confirmada na página e no comunicado da FGV. Novo: Cafelândia/PR (fonte secundária). Páginas da FCC lidas e não incluídas: ALEMS (concurso homologado), ManausPrev (provas já aplicadas) e Câmara de Presidente Prudente (resultado definitivo publicado). Também não incluídos: Câmara de Aral Moreira/MS (prova em 13/12/2026), Câmara de Jateí/MS (prova em 08/2026), Itaguajé/PR (sem cargo contábil citado), Sefaz-AL (prova objetiva em 20/12/2026). Sem prorrogação para Tapes (31/12), Jandira, Serranos, Pirangi, Novo São Joaquim (04/01) e Tijucas (05/01).",
+   "ufs": [
+    "SP",
+    "BA",
+    "PA",
+    "SC",
+    "PI",
+    "AP"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Fundatec",
+    "IBFC",
+    "Instituto AOCP",
+    "Quadrix",
+    "Idecan",
+    "Consulplan",
+    "IBGP",
+    "FUNDEP",
+    "Instituto Access",
+    "Consulpam",
+    "IDIB",
+    "Fafipa",
+    "Avança SP",
+    "IBAM",
+    "Legatus",
+    "Unoesc",
+    "Amauc",
+    "Instituto Dom",
+    "IASPE",
+    "IBED",
+    "Aprender SC"
+   ]
+  },
+  {
+   "data": "2026-12-31",
+   "tipo": "tarefa diária",
+   "inicio": "2026-12-31T09:55:35Z",
+   "fim": "2026-12-31T10:00:00Z",
+   "ufs_pesquisadas": [
+    "DF",
+    "SE",
+    "TO",
+    "SP",
+    "BA",
+    "PA"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "quadrix.org.br",
+    "institutoconsulplan.org.br",
+    "idecan.org.br"
+   ],
+   "buscas": 30,
+   "concursos_examinados": 50,
+   "editais_lidos": [],
+   "registros_antes": 174,
+   "registros_depois": 175,
+   "novos": [
+    "camara-ferros-mg-2027: Controlador Interno (Instituto Evo), inscrições 08/03–07/04/2027, prova 02/05/2027 (fonte secundária, PCI)"
+   ],
+   "alterados": [
+    "camara-pendencias-rn-2026: edital republicado com novo cronograma, inscrições 07/01–07/02/2027 (antes 28/12–31/01), situação \"Inscrições em breve\" (fonte secundária, PCI)"
+   ],
+   "removidos": [],
+   "confirmados_oficialmente_hoje": [],
+   "pendentes_de_verificacao": [
+    "157 registros sem edital oficial lido"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)",
+    "jcconcursos.com.br: site (HTTP 403)"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/9bc1f243cf224c052508905cad416b84 (versão 77, updated.at 2026-12-31T09:57:47Z)",
+   "github_atualizado": true,
+   "github_commit": "e3b5110dcdac0cf396f98c613145be73cdf285af",
+   "falhas": [],
+   "nota": "Rodízio DF, SE, TO, SP, BA, PA. Nenhum edital oficial lido hoje. Novo: Câmara de Ferros/MG. Alterado: Câmara de Pendências/RN (republicação). Não incluídos: SEEC-DF Planejamento Urbano (Consulpam, 14/01–05/02/2027; nenhuma especialidade contábil nas fontes), Câmara de Portel/PA (prova em 20/12/2026), Sefaz-BA (edital ainda não publicado), Salvador/BA e Firmino Alves/BA (cargo contábil não confirmado). Sem prorrogação encontrada para Tapes (31/12), Vera Cruz (03/01), DPE-AM (04/01), Caratinga (05/01) e Luislândia (06/01).",
    "ufs": [
     "SP",
     "BA",
