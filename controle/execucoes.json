@@ -30,55 +30,8 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 3,
+ "proxima_posicao": 9,
  "execucoes": [
-  {
-   "data": "2026-11-02",
-   "tipo": "tarefa diária",
-   "inicio": "2026-11-02T09:55:41Z",
-   "fim": "2026-11-02T10:00:29Z",
-   "ufs_pesquisadas": [
-    "ES",
-    "AL",
-    "RO",
-    "DF",
-    "SE",
-    "TO"
-   ],
-   "bancas_consultadas_no_site": [
-    "cebraspe.org.br",
-    "conhecimento.fgv.br",
-    "concursosfcc.com.br",
-    "vunesp.com.br",
-    "fundatec.org.br",
-    "ibfc.org.br",
-    "institutoaocp.org.br",
-    "quadrix.org.br",
-    "institutoconsulplan.org.br",
-    "idecan.org.br"
-   ],
-   "buscas": 30,
-   "concursos_examinados": 75,
-   "editais_lidos": 1,
-   "registros_antes": 143,
-   "registros_depois": 153,
-   "novos": 13,
-   "alterados": 6,
-   "removidos": 3,
-   "confirmados_oficialmente_hoje": 0,
-   "pendentes_de_verificacao": 138,
-   "fontes_inacessiveis": [
-    "www.vunesp.com.br: bloqueio do site (Akamai 403)",
-    "WebFetch: limitação da ferramenta (DNS); leitura com curl + pdftotext",
-    "ferramentas mcp__claude-artifacts indisponíveis nesta execução; painel atualizado pelas ferramentas antigas (ArtifactData/Artifact)"
-   ],
-   "painel_atualizado": true,
-   "painel_arquivo": "/_blob/52daaf3b4f836c4fd4bbf15117bc5074",
-   "github_atualizado": true,
-   "github_commit": "943c8bfcbe0d064bba6a06f926f8d75e3733770e",
-   "falhas": [],
-   "nota": "Página oficial lida: FGV conhecimento.fgv.br/concursos/tcesc26 (TCE-SC já com provas objetiva e discursiva realizadas; registro 'Previsto' removido). 13 novos por fonte secundária (PCI Concursos): Suzano/SP, Pirapozinho/SP, Cunha/SP, Câmara de Altair/SP, Câmara de Laranjal/MG, Câmara de Jacutinga/MG, Câmara de Soledade/RS, Nova Pádua/RS, Câmara de São Francisco do Sul/SC, Câmara de Santa Terezinha do Progresso/SC, UFMS, Juquiá/SP e Câmara de Portel/PA. Chã Preta/AL: edital republicado, inscrições até 12/11 e prova 06/12. Datas de prova encontradas (registros mantidos): CREMERJ 13/12, Nova Prata do Iguaçu 15/11, Pedro Teixeira 29/11, Câmara de São Benedito 29/11, Câmara de Candeias do Jamari 22/11. Removidos por prova já realizada: Câmara de Ponta Porã/MS e São Joaquim da Barra/SP. Processos seletivos simplificados ignorados (Dores do Rio Preto/ES, Navegantes/SC, Santa Luzia d'Oeste/RO)."
-  },
   {
    "data": "2026-11-03",
    "tipo": "tarefa diária",
@@ -3898,6 +3851,97 @@
    "github_commit": "e3b5110dcdac0cf396f98c613145be73cdf285af",
    "falhas": [],
    "nota": "Rodízio DF, SE, TO, SP, BA, PA. Nenhum edital oficial lido hoje. Novo: Câmara de Ferros/MG. Alterado: Câmara de Pendências/RN (republicação). Não incluídos: SEEC-DF Planejamento Urbano (Consulpam, 14/01–05/02/2027; nenhuma especialidade contábil nas fontes), Câmara de Portel/PA (prova em 20/12/2026), Sefaz-BA (edital ainda não publicado), Salvador/BA e Firmino Alves/BA (cargo contábil não confirmado). Sem prorrogação encontrada para Tapes (31/12), Vera Cruz (03/01), DPE-AM (04/01), Caratinga (05/01) e Luislândia (06/01).",
+   "ufs": [
+    "SP",
+    "BA",
+    "PA",
+    "SC",
+    "PI",
+    "AP"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Fundatec",
+    "IBFC",
+    "Instituto AOCP",
+    "Quadrix",
+    "Idecan",
+    "Consulplan",
+    "IBGP",
+    "FUNDEP",
+    "Instituto Access",
+    "Consulpam",
+    "IDIB",
+    "Fafipa",
+    "Avança SP",
+    "IBAM",
+    "Legatus",
+    "Unoesc",
+    "Amauc",
+    "Instituto Dom",
+    "IASPE",
+    "IBED",
+    "Aprender SC"
+   ]
+  },
+  {
+   "data": "2027-01-01",
+   "tipo": "tarefa diária",
+   "inicio": "2027-01-01T09:55:37Z",
+   "fim": "2027-01-01T10:00:00Z",
+   "ufs_pesquisadas": [
+    "SC",
+    "PI",
+    "AP",
+    "MG",
+    "PE",
+    "AM"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "concursosfcc.com.br",
+    "vunesp.com.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "quadrix.org.br",
+    "institutoconsulplan.org.br",
+    "idecan.org.br"
+   ],
+   "buscas": 30,
+   "concursos_examinados": 55,
+   "editais_lidos": [],
+   "registros_antes": 175,
+   "registros_depois": 178,
+   "novos": [
+    "camara-guape-mg-2027: Contador (IBGP), inscrições 08/03–08/04/2027, prova 30/05/2027 (fonte secundária, PCI)",
+    "prefeitura-pedro-leopoldo-mg-2027: Contador (IBGP), inscrições 07/04–06/05/2027, prova 06/06/2027 (fonte secundária, PCI)",
+    "prefeitura-regente-feijo-sp-2026: Contador CR (CONSESP), inscrições 31/12/2026–24/01/2027, prova 14/02/2027 (fonte secundária, PCI)"
+   ],
+   "alterados": [
+    "camara-maxaranguape-rn-2026: inscrições reabertas até 15/01/2027, prova remarcada para 21/02/2027 (fonte secundária, PCI)",
+    "camara-natividade-da-serra-sp-2026: inscrições prorrogadas até 04/02/2027 (Retificação nº 01); nova data de prova não informada (fonte secundária, PCI)",
+    "prefeitura-tapes-rs-2026: inscrições encerradas em 31/12/2026, mantido até a prova (31/01/2027)"
+   ],
+   "removidos": [],
+   "confirmados_oficialmente_hoje": [],
+   "pendentes_de_verificacao": [
+    "160 registros sem edital oficial lido"
+   ],
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403)",
+    "quadrix.org.br: site (HTTP 403)"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/c2741e9256086d56512de6dbd1d56fe7 (versão 78, updated.at 2027-01-01T09:57:56Z)",
+   "github_atualizado": true,
+   "github_commit": "76d0dd7e336dc2649944026cf9dc691cc30c1c0f",
+   "falhas": [],
+   "nota": "Rodízio SC, PI, AP, MG, PE, AM. Nenhum edital oficial lido hoje; páginas da Quadrix (CRC-PE, Cofen, Coren-SP) responderam 403. Novos do PCI: Câmara de Guapé/MG, Pedro Leopoldo/MG e Regente Feijó/SP. Alterados: Maxaranguape/RN (reabertura) e Natividade da Serra/SP (prorrogação). Já na lista: Major Gercino, Celso Ramos, Capela Nova, São José do Alegre, Coronel Xavier Chaves, Itamonte, SimPIAUÍ, Coxilha, CRC-PE, Cofen, Coren-SP, TJPB, INB, Extrema. Não incluídos: CGE-AP (sem edital), Sefaz-SC (inscrições encerradas em 10/2026), Sefaz-AM (sem novo edital), Câmara de Ferreiros/PE (prova em 20/12/2026). Sem prorrogação encontrada para Imbuia, Pirangi (04/01), Paranaguá e Santa Terezinha (06/01).",
    "ufs": [
     "SP",
     "BA",
