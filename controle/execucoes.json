@@ -30,56 +30,8 @@
   "TO"
  ],
  "ufs_por_execucao": 6,
- "proxima_posicao": 9,
+ "proxima_posicao": 15,
  "execucoes": [
-  {
-   "data": "2026-11-03",
-   "tipo": "tarefa diária",
-   "inicio": "2026-11-03T09:55:36Z",
-   "fim": "2026-11-03T09:59:37Z",
-   "ufs_pesquisadas": [
-    "SP",
-    "BA",
-    "PA",
-    "SC",
-    "PI",
-    "AP"
-   ],
-   "bancas_consultadas_no_site": [
-    "cebraspe.org.br",
-    "conhecimento.fgv.br",
-    "concursosfcc.com.br",
-    "vunesp.com.br",
-    "fundatec.org.br",
-    "ibfc.org.br",
-    "institutoaocp.org.br",
-    "quadrix.org.br",
-    "institutoconsulplan.org.br",
-    "idecan.org.br"
-   ],
-   "buscas": 30,
-   "concursos_examinados": 80,
-   "editais_lidos": 2,
-   "registros_antes": 153,
-   "registros_depois": 157,
-   "novos": 4,
-   "alterados": 8,
-   "removidos": 0,
-   "confirmados_oficialmente_hoje": 1,
-   "pendentes_de_verificacao": 141,
-   "fontes_inacessiveis": [
-    "www.vunesp.com.br: bloqueio do site (Akamai 403)",
-    "www2.fundatec.org.br: bloqueio do site (desafio AWS WAF, resposta 202 vazia)",
-    "WebFetch: limitação da ferramenta (DNS); leitura com curl + pdftotext",
-    "ferramentas mcp__claude-artifacts indisponíveis nesta execução; painel atualizado pelas ferramentas antigas (ArtifactData/Artifact)"
-   ],
-   "painel_atualizado": true,
-   "painel_arquivo": "/_blob/0059b39695e50054265d32ab980eac41",
-   "github_atualizado": true,
-   "github_commit": "cfb221af247d768e6ee2f0037ef1ba14f1c4e8bb",
-   "falhas": [],
-   "nota": "Leitura oficial: página da FCC (concursosfcc.com.br/concursos/sefsc126/) e Edital nº 01/2026 da SEF/SC (PDF) — novo registro Auditor Estadual de Finanças Públicas – Ciências Contábeis (20 vagas, R$ 25.337,61, prova 22/11, conteúdo programático conferido). Novos por fonte secundária (PCI): IPAM Porto Velho/RO, Prefeitura e Câmara de Faina/GO (reabertura) e TRF3 Técnico Judiciário – Contabilidade. Datas de prova preenchidas (fonte secundária): Barão de Cotegipe 22/11 e Serra Alta 15/11 (mantidos, evitando exclusão), Paulo de Faria 22/11, SAAE Pirapora 20/12, Realeza 17/01/2027. Situação ajustada pelas datas: Paraíso das Águas encerrada; Câmara de Três Pontas e Realeza abertas. CGU: sem prorrogação encontrada (fim 04/11)."
-  },
   {
    "data": "2026-11-04",
    "tipo": "tarefa diária",
@@ -3942,6 +3894,94 @@
    "github_commit": "76d0dd7e336dc2649944026cf9dc691cc30c1c0f",
    "falhas": [],
    "nota": "Rodízio SC, PI, AP, MG, PE, AM. Nenhum edital oficial lido hoje; páginas da Quadrix (CRC-PE, Cofen, Coren-SP) responderam 403. Novos do PCI: Câmara de Guapé/MG, Pedro Leopoldo/MG e Regente Feijó/SP. Alterados: Maxaranguape/RN (reabertura) e Natividade da Serra/SP (prorrogação). Já na lista: Major Gercino, Celso Ramos, Capela Nova, São José do Alegre, Coronel Xavier Chaves, Itamonte, SimPIAUÍ, Coxilha, CRC-PE, Cofen, Coren-SP, TJPB, INB, Extrema. Não incluídos: CGE-AP (sem edital), Sefaz-SC (inscrições encerradas em 10/2026), Sefaz-AM (sem novo edital), Câmara de Ferreiros/PE (prova em 20/12/2026). Sem prorrogação encontrada para Imbuia, Pirangi (04/01), Paranaguá e Santa Terezinha (06/01).",
+   "ufs": [
+    "SP",
+    "BA",
+    "PA",
+    "SC",
+    "PI",
+    "AP"
+   ],
+   "bancas": [
+    "Cebraspe",
+    "FGV",
+    "FCC",
+    "Vunesp",
+    "Fundatec",
+    "IBFC",
+    "Instituto AOCP",
+    "Quadrix",
+    "Idecan",
+    "Consulplan",
+    "IBGP",
+    "FUNDEP",
+    "Instituto Access",
+    "Consulpam",
+    "IDIB",
+    "Fafipa",
+    "Avança SP",
+    "IBAM",
+    "Legatus",
+    "Unoesc",
+    "Amauc",
+    "Instituto Dom",
+    "IASPE",
+    "IBED",
+    "Aprender SC"
+   ]
+  },
+  {
+   "data": "2027-01-02",
+   "tipo": "tarefa diária",
+   "inicio": "2027-01-02T09:55:32Z",
+   "fim": "2027-01-02T09:58:40Z",
+   "ufs_pesquisadas": [
+    "GO",
+    "RN",
+    "RR",
+    "RJ",
+    "CE",
+    "MT"
+   ],
+   "bancas_consultadas_no_site": [
+    "cebraspe.org.br",
+    "conhecimento.fgv.br",
+    "vunesp.com.br",
+    "fundatec.org.br",
+    "ibfc.org.br",
+    "institutoaocp.org.br",
+    "quadrix.org.br",
+    "institutoconsulplan.org.br",
+    "idecan.org.br",
+    "urca.br"
+   ],
+   "buscas": 33,
+   "concursos_examinados": 48,
+   "editais_lidos": 0,
+   "registros_antes": 178,
+   "registros_depois": 179,
+   "novos": [
+    "camara-farias-brito-ce-2027"
+   ],
+   "alterados": [
+    "prefeitura-sao-miguel-dos-milagres-al-2026",
+    "iffluminense-rj-2026",
+    "prefeitura-vera-cruz-rs-2026"
+   ],
+   "removidos": [],
+   "confirmados_oficialmente_hoje": [],
+   "pendentes_de_verificacao": 161,
+   "fontes_inacessiveis": [
+    "vunesp.com.br: site (HTTP 403 no teste de leitura)",
+    "www.urca.br: rede (CONNECT tunnel 403)",
+    "concursosfcc.com.br: ferramenta (busca com allowed_domains sem resultados)"
+   ],
+   "painel_atualizado": true,
+   "painel_arquivo": "/_blob/99508a12d517c6e4f82a6682782eebfa",
+   "github_atualizado": true,
+   "github_commit": "0ba497d20787f02355beacaa0955e2a173ecbcac",
+   "falhas": [],
+   "nota": "UFs GO, RN, RR, RJ, CE, MT. Novo por fonte secundária (PCI): Câmara de Farias Brito/CE (Controlador Interno, URCA/CEV, inscrições 01/02–08/03/2027, prova 11/04/2027). Alterados por fonte secundária: São Miguel dos Milagres/AL (4ª retificação reabriu inscrições até 14/01/2027; cronograma alterado), IFFluminense (retificação Edital 63/2026; prazo inalterado), Vera Cruz/RS (retificação da formação do Auditor de Controle Interno). Não incluídos: Senac-MA (processo seletivo), Quiterianópolis, Solonópole, Morrinhos/CE e Inaciolândia/GO (sem cargo de Contador/controle interno confirmado nas fontes). Nenhum edital oficial lido; nenhuma remoção.",
    "ufs": [
     "SP",
     "BA",
